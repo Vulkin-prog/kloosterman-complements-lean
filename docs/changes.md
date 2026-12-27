@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-Checked 9 of 17 numbered results. Theorem 1.1, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1 and 6.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 8 results are open. The published article is unchanged.
+Checked 10 of 17 numbered results. Theorem 1.1, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1, 6.1 and 8.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 7 results are open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -264,3 +264,11 @@ For $1\le U$, $M\le U$ and $32U\le p$, use the weights $|\sum_{j<k} e_p(jy)|^2/(
 ### §8. Averaging over products
 
 For a fixed nonzero multiplier the nonzero fibers of the map $(i,j)\mapsto \ell ij$ in the two integer windows have at most $48CS$ elements. The argument counts integer representatives of a residue and the divisors of each nonzero representative. At zero we use the total spectral mass directly. With $Q^2 B^{313}\|g\|_{U^2}^4\le 1$, the mean of the energy of the regular modes is at most $10^8 C^4 S^2/B$ under the window and packet hypotheses of §8. The center of a row may depend on its index.
+
+### §8. Lemma 8.1
+
+The translated tent has real part at least half the captured mass after correction by the phase of its center. The powers in the next two Cauchy estimates give the exponent $256$ in the moving-window inequality. With $D=S^{512}$ choose $Z=S^{15366}$ for the independent increments, $Q=S^{569054}$ and $B=S^{15368}$. The finite estimate assumes $S\ge\max(10^{10},10C)$, $M\ge S^{5794174}$ and $\|g\|_{U^2}\le S^{-1487073}$. Its conclusion is uniform over all real centers, one for each increment. See `Products.lemma_8_1`.
+
+### §13. Primitive characters and a single vertex
+
+The [quadratic fiber argument](quadratic-fibers.md) gives the bound $\|f\|_{U^3}^8\le\tau(q)\|\widehat f\|_\infty$ for all multiplicative functions on $\mathbb Z/q\mathbb Z$ bounded by one. In the primitive character case this improves the local exponent from $1/336$ to $1/16$ by a single argument for every conductor. A separate mixed cube estimate preserves the full density of the subgroup supporting the function at the origin. Averaging over one period separates the two factors of a weighted character with an explicit error controlled by total variation. The remaining large Mellin frequency and summation steps are open.

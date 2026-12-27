@@ -49,3 +49,6 @@ public import KloostermanComplements.PacketBound
 public import KloostermanComplements.PairMass
 public import KloostermanComplements.WindowDifference
 public import KloostermanComplements.MeanEnergy
+public import KloostermanComplements.SingleAtom
+public import KloostermanComplements.MovingWindow
+public import KloostermanComplements.DoubleCauchy

@@ -7,17 +7,17 @@ An open section may contain checked intermediate results. Its full statement is 
 | --- | --- | --- | --- |
 | 1 | Which weights can a modular inverse carry? | `th:inverse`, `th:primes`, `th:bil` | 1.1 checked. 1.2 and 1.3 open |
 | 2 | Completing an integer column | `prop:complement` | 2.1 checked |
-| 3 | Four forms on a column | `lem:column` | Open |
-| 4 | Balanced products and the three squares | `prop:raw` | Open |
-| 5 | A rational approximation test on three rows | `lem:incidence`, `cor:triple`, `cor:para` | Open |
-| 6 | Separating two directions with a common shift | `lem:shifts` | Open |
-| 7 | Two tetrahedra of frequencies | `prop:tetra` | Open |
-| 8 | Three slopes at a product spacing | `lem:spread` | Open |
+| 3 | Four forms on a column | `lem:column` | 3.1 checked |
+| 4 | Balanced products and the three squares | `prop:raw` | 4.1 checked |
+| 5 | A rational approximation test on three rows | `lem:incidence`, `cor:triple`, `cor:para` | 5.1, 5.2 and 5.3 checked |
+| 6 | Separating two directions with a common shift | `lem:shifts` | 6.1 checked |
+| 7 | Two tetrahedra of frequencies | `prop:tetra` | 7.1 checked |
+| 8 | Three slopes at a product spacing | `lem:spread` | 8.1 checked |
 | 9 | A model for a convolution | `prop:model` | Open |
 | 10 | Two insertions in a cube of order three | Supporting argument | Open |
 | 11 | The same complement in the periodic model | `th:central`, `cor:sw` | Open |
 | 12 | From central products to primes | Supporting argument | Open |
-| 13 | Large conductors or large Mellin frequencies | `lem:high` | Open |
+| 13 | Large conductors or large Mellin frequencies | `lem:high` | Local character and subgroup estimates checked. Full lemma open |
 | 14 | The estimates with at most three intervals | `lem:intervals` | Open |
 
 ## Checked ingredients
@@ -79,3 +79,5 @@ An open section may contain checked intermediate results. Its full statement is 
 - §8, packet summation. `PeakRows` and `DividedRows` bound the minor packets. `ArcDivisor` recovers the denominator dividing a row. `CommonSet`, `PacketCover` and `PairMass` control all regular spectral differences while counting a frequency in the common set at most once per row.
 - §8, horizontal differences. `ShortAverage` and `SievedMean` provide a positive majorant and finite large sieve. `ArcSieve` gives the loss `3072*C*S`. `WindowDifference` checks the support and averages the regular part.
 - §8, average over the two increments. `FullDifference` and `ProductCount` treat the spectral identity and the nonzero product fibers. `ProductMode` and `MeanMass` separate common frequencies from minor packets. `MeanEnergy.energy_average` combines these bounds with the translation estimate.
+- §8, moving frequency window. `AlignedShift` and `WindowLift` convert the captured mass to a shared box correlation. `WindowJensen`, `MeanIndependent` and `MeanShare` take the two averages. `PacketLengths`, `FittingPackets` and `MovingWindow` check all scales and prove `Products.lemma_8_1`. `DoubleCauchy` supplies the weighted fourth moment for the bilinear application.
+- §13. `ShiftMatrix`, `FiberEnergy`, `Parabola`, `ZeroProducts` and `PrimitiveCube` prove the estimate for all conductors. `CubeRestriction` and `SubgroupBound` control a mixed cube. `DivisiblePatch` and `ScalePatch` change the ambient group. `SmoothDrift`, `PeriodicDrift`, `PeriodCube` and `SingleAtom` give the weighted character bound and the factor $1/l$ at one vertex.
