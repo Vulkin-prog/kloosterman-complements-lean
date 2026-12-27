@@ -28,3 +28,4 @@ public import KloostermanComplements.AmplifiedSum
 public import KloostermanComplements.Doubles
 public import KloostermanComplements.TrimDoubles
 public import KloostermanComplements.MinorSize
+public import KloostermanComplements.FromThree
