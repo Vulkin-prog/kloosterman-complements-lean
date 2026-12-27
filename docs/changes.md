@@ -302,3 +302,11 @@ The full saving becomes $Z^{-1/128}$, compared with $Z^{-1/75264}$ in the first 
 ### §9. Hybrid sieve and coefficient estimate
 
 The [new argument](hybrid-mass.md) replaces the use of continuous Plancherel by an integral of translates of the finite grid from *Variance*. It applies to arbitrary subsets of the dyad. The mass before collecting common characters is at most $8C_0 H B^2D^3(1+\log R)$, with the constants defined in the linked note. The pointwise assertion is checked on all nonnegative integers. The Fourier assertion is still needed for Proposition 9.1.
+
+### §9. Direct minor-arc bound
+
+Let $X=UV$, $1\le R\le \min(U,V)$, and suppose $|\xi-a/d|>R/X$ for every $a\in\mathbb Z$ and $1\le d\le R$. We can assume $U\le V$. Partition the circle into $\lceil4V\rceil$ equal intervals. Every cell contains at most $12U/R$ points $\{u\xi\}$, counting multiplicity.
+
+Indeed, if all differences of distinct indices in this cell have absolute value at least $R$, spacing suffices. Otherwise fix one nonzero difference $m$ with $|m|\le R$. For any other difference $n$, there are integers $a,b$ with $|m\xi-a|,|n\xi-b|\le1/(4V)$. The integer $an-bm$ has absolute value at most $2U/(4V)<1$. Hence $|n|\,|\xi-a/m|=|n\xi-b|$ and $|n|\le U/R$. The indices lie in a short interval.
+
+[The grid sieve](../KloostermanComplements/MinorSieve.lean) and Cauchy's inequality give $16\exp(2\pi) X AB/\sqrt R$ for the complete rectangle, with coefficient bounds $A,B$. With $p>2\max(U,V)$, [any moving prefix](../KloostermanComplements/MovingPrefix.lean) of the larger variable costs at most $1+2(1+\log p)$ by finite Fourier inversion. This includes $uv\le w$ for every $w$. [The formal bound](../KloostermanComplements/MinorControl.lean) also allows a weight in $uv$ of controlled variation. The proof uses no rational approximation theorem. The estimate for the smoothed kernel on the major arcs remains open.

@@ -59,3 +59,4 @@ public import KloostermanComplements.HighModel
 public import KloostermanComplements.FromMellin
 public import KloostermanComplements.MellinSlot
 public import KloostermanComplements.ActualModel
+public import KloostermanComplements.MinorControl
