@@ -39,3 +39,4 @@ public import KloostermanComplements.SelectVertices
 public import KloostermanComplements.ParallelogramBound
 public import KloostermanComplements.SeparateTwice
 public import KloostermanComplements.ThreeShifts
+public import KloostermanComplements.TentOperator
