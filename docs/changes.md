@@ -149,3 +149,5 @@ $$
 \Delta q=a(r'm-rm'),\qquad \Delta\ell Q=a(r'b-rb').
 $$
 The second arguments become rational linear forms on $(b,b')$. Their numerator determinant is nonzero exactly when $rp't'\ne r'pt$. Thus the calculation needs neither Bézout coordinates for the reduced moduli nor division of the column determinant by $a$. The price is a larger parameter $k$.
+
+Use the entire pool $L<p\le64L$ for every $n$. The factor multiplying the original sum is then exactly its cardinality. The first square pairs samples with the same $n$ and the same residue of $qp$ modulo $n$. With $x=Y^{\eta/2}$ and $L=x^{1024}$, the bounds on the resulting integer parameters include $|r|\le x^{11}L$ and $|k|\le x^{22}L^2$. No pair has yet been discarded in the inequality for the original sum.

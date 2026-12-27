@@ -23,3 +23,5 @@ public import KloostermanComplements.FullColumns
 public import KloostermanComplements.FourOnColumn
 public import KloostermanComplements.DirectMinor
 public import KloostermanComplements.KeyPairs
+public import KloostermanComplements.LinkBounds
+public import KloostermanComplements.AmplifiedSum
