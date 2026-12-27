@@ -8,7 +8,7 @@ PDF SHA-256 · `2836d674cb6aa0b7163d06e31dd1a78a2842995e682736e6acc0690441a27fa0
 
 Checked 12 of 17 numbered results. Theorems 1.1 and 1.3, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 5 results are open. No Palomar submission has been made for this work.
 
-[The coefficient bound in §9](docs/hybrid-mass.md) and the uniform pointwise estimate now hold, including separate restrictions of each height integral. The Fourier approximation remains open.
+[The coefficient bound in §9](docs/hybrid-mass.md) and the uniform pointwise estimate now hold, including separate restrictions of each height integral. [The finite Fourier estimate](docs/discrete-fourier.md) holds at every real frequency. Its restriction to intervals and the final passage to the cyclic norm remain to be checked.
 
 The main estimates concern arbitrary bounded weights on integral linear forms, a bilinear average of three finite-field translates, and the level $1/2+10^{-17}$ for primes in **one fixed nonzero residue class**. In the last estimate the maximum is over the endpoint. The modulus may be any positive integer coprime to that class within the indicated range.
 
