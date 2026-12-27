@@ -40,3 +40,4 @@ public import KloostermanComplements.ParallelogramBound
 public import KloostermanComplements.SeparateTwice
 public import KloostermanComplements.ThreeShifts
 public import KloostermanComplements.TentOperator
+public import KloostermanComplements.BoxReplace

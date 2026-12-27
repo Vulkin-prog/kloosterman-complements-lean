@@ -226,3 +226,7 @@ For the fourth entry, group the four samples by the **integer** $v=t_0-t_2-t_1+t
 ### §§7–8. Finite cutoffs
 
 Use the normalized overlap of a segment of $\lfloor 3rp/2\rfloor$ grid points with a translate of itself. Its spectrum is a nonnegative squared modulus with total mass one. For $10\le rp$ and $r\le1/4$, shifting the tent to the grid point nearest an arbitrary real centre gives a multiplier at least $1/6$ in radius $r$ and zero beyond $2r$. The filter applies to any integral multiple of the frequency. This uses only finite Fourier inversion, also for the translated windows of §8. The constant $1/6$ replaces $1/2$ at the inner edge and does not change the powers.
+
+### §7. Positive horizontal replacement
+
+It suffices to Fourier transform in the horizontal variable. Each mode contributes a nonnegative amount to the average by the square identity. With the mode fixed, sum over the slope shift first. The vertical correlation costs at most the energy of the mode by Cauchy. If the remaining geometric mean exceeds $1/D_i$, apply the linear recurrence estimate on the segment of length $T$. This forces $q\le 2048D_i$ and $\|q\xi/p\|_{\mathbb T}\le 48 D_i^2/(TR)$. Thus the exponent of $D_i$ in the cutoff falls from three to two. The argument does not require the vertical Fourier variable or any assumption on its frequency. The exact hypotheses of the finite replacement are in `Spectrum.Ready`.
