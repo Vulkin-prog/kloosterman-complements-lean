@@ -118,3 +118,7 @@ A face with second normal $b=0$ cannot move. Otherwise, among first columns in t
 ### §3. Summing the main term over second residues
 
 Take the constant mode before applying the triangle inequality over the second residue. Its region is the same for every such residue. At a primitive first column at most $d$ second residues are compatible, because the exact lifts differ by an integral multiple of the first column. Normalize their sum by $d$ and extend the new function by zero to residues which have no primitive lift. Its modulus is at most one. This costs $d$ in front of the constant-mode estimate, while the error terms can be added over all $d^2$ residues.
+
+### §3. Shape of the support
+
+The finite reduction uses sup norms. The assumptions $|v|_\infty\ge Y/(2H_1)$, $|v|_\infty,|w|_\infty\le H_1Y$ are sufficient on the nonzero terms of determinant $D$. This includes the stated Euclidean restrictions. The partition uses four successive cuts on signed coordinates, assigning ties to the first successful cut. A content $h$ changes the two bounds for the first column by the exact factor $1/h$.
