@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-Checked 3 of 17 numbered results. Theorem 1.1, Proposition 2.1 and Lemma 3.1 have complete proofs, including stronger variants. The other 14 results are open. The published article is unchanged.
+Checked 4 of 17 numbered results. Theorem 1.1, Propositions 2.1 and 4.1 and Lemma 3.1 have complete proofs, including stronger variants. The other 13 results are open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -167,3 +167,16 @@ $$
 (\Delta\ell pp'rr')\,(a\ell pp'r^2(r')^2).
 $$
 The first factor clears every denominator. The second preserves the integrality tests modulo $r,r^2,r',(r')^2$, the common divisor tests and the exclusions involving the primes. For a pair of representations use the product of their periods. On the determinant surface the resulting residue condition together with the interval cuts is equivalent in both directions to membership in the original set of terms with this label.
+
+### §4. Final bounds and broader range
+
+Write $K=x^{1100}$. The product period is at most $K^{28}$. There are at most 32 faces, including those for the two copies of each repeated argument, and at most $K^{20}$ labels. Put the positive weight from the first representation first, so that the required norm is exactly that of the given function. Interchanging the columns in the column lemma changes the prescribed determinant from $\Delta$ to $-\Delta$. The four-distinct-direction sum is bounded by $Y^2$, which completes the three-square argument above.
+
+More generally, let $x=Y^\delta$ with $0<492800\delta\le\rho_4/16$. Use $U=x^{15400}$ and height $K^{28}=U^2$. The column estimate costs at most $x^2Y^2/U^7$ per label for sufficiently large $Y$. The elementary losses are then uniform for all integers $0<|a|\le x$. The result is
+$$
+Y^{1-5\delta}\le M,N,Q\le Y^{1+5\delta},\qquad
+\|F\|_{U^3}\le Y^{-492800\delta}
+\quad\Longrightarrow\quad
+S\le Y^{2-11\delta}.
+$$
+The field function may be any 1-bounded extension agreeing with $F$ on the dyad and obeying the norm bound. The prime field range is unchanged. For the published threshold $c=280000\eta$ take $\delta=25\eta/44$. This increases the admissible half-width from $5\eta/2$ to $125\eta/44$ and the saving from $2\eta$ to $25\eta/4$. The proof uses the column estimate of §3 with its uniform constants. No improvement to the level of distribution is asserted here.
