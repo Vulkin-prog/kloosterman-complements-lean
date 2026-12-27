@@ -64,3 +64,14 @@ public import KloostermanComplements.QuantitativeFourier
 public import KloostermanComplements.ModelWindows
 public import KloostermanComplements.MajorEntry
 public import KloostermanComplements.BandSquare
+public import KloostermanComplements.NaturalProduct
+public import KloostermanComplements.CentralBudget
+public import KloostermanComplements.CentralReduction
+public import KloostermanComplements.CentralScales
+public import KloostermanComplements.WideRange
+public import KloostermanComplements.TotalCost
+public import KloostermanComplements.WideCriterion
+public import KloostermanComplements.WideGeometry
+public import KloostermanComplements.WidePreparation
+public import KloostermanComplements.IndependentBox
+public import KloostermanComplements.CentralTheorem

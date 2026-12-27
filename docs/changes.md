@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-Checked 13 of 17 numbered results. Theorems 1.1 and 1.3, Propositions 2.1, 4.1, 7.1 and 9.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 4 results are open. The published article is unchanged.
+Checked 14 of 17 numbered results. Theorems 1.1, 1.3 and 11.1, Propositions 2.1, 4.1, 7.1 and 9.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 3 results are open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -330,3 +330,15 @@ Indeed, if all differences of distinct indices in this cell have absolute value 
 For a fixed input $y$, bound the change in the output coordinate by the sum of the [two adjacent mesh majorants](../KloostermanComplements/TransverseDecay.lean). On any subset of the central band the variation is bounded by $40BCT/M$, including the factor $1/y$ in the model. [A common dual sequence](../KloostermanComplements/DualDiscrepancy.lean) preserves the order of the absolute values over the moduli. Thus partial summation needs a bound on common intervals only.
 
 For $1\le D$, $0<W\le D$ and $DW\le\min(M,N)$, the [change of conductor cutoff](../KloostermanComplements/BandSquare.lean) costs at most $2Z^7AMN/W$, assuming squared masses at most $AM,AN$. Here $Z$ is a logarithmic allowance as in [Numerators](https://github.com/Vulkin-prog/kloosterman-numerators-lean/blob/10eb0438cc093ea16e70c6c03ead90046f72bcfa/FreeNumerator/FactorSums.lean). This is the range used here. The proof uses the induced-character large sieve there.
+
+## §11. Wider periodic range
+
+Put $\eta=10^{-17}$. For sufficiently large $Y$ the [strong estimate](../KloostermanComplements/CentralTheorem.lean) is
+\[
+  \min(Y^{2-15\eta},MN\,Y^{-\eta})
+\]
+for the sum of absolute values over $q$ in Theorem 11.1. Here $M,N,Q$ independently belong to $[Y^{1-7\eta},Y^{1+7\eta}]$, the absolute value of the residue can grow up to $Y^{3\eta/2}$ and the conductor removed is still $M^{1/6000}$. As in the paper the residue is nonzero and $UV=M$ with both factors at least $M^{1/5}$. Only the lower bounds for $M$ and $N$ are needed to deduce the second estimate from the first. In particular, there is no comparability condition on $MN$.
+
+The proof also accepts weights of modulus at most $Y^{10^{-22}}$ in [the independent estimate](../KloostermanComplements/IndependentBox.lean). Divisor-bounded inputs satisfy this eventually. The raw estimate uses $\delta=3\eta/2$, so the threshold $492800\delta$ is below $8\cdot10^{-12}$, even after converting the scale from $M$ to $Y$. The two dyads of the product fit in the box of half-width $5\delta$. The slack between $11\delta$ and $15\eta$ covers the finite normalization factors.
+
+[The budget](../KloostermanComplements/TotalCost.lean) uses $Z=Y^{10^{-20}}$. The smooth contribution on one dyad is at most $Y^{2-1/1000}$. Moving the conductor threshold costs at most $Y^{2-1/10000}$ there. The uniformity term, including the projection of the uniform residual, is at most $Y^{2-16\eta}$. Both endpoints and both dyads are included in the final bound.
