@@ -14,7 +14,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 7 | Two tetrahedra of frequencies | `prop:tetra` | 7.1 checked |
 | 8 | Three slopes at a product spacing | `lem:spread` | 8.1 checked |
 | 9 | A model for a convolution | `prop:model` | Open |
-| 10 | Two insertions in a cube of order three | Supporting argument | Open |
+| 10 | Two insertions in a cube of order three | Supporting argument | Mixed cubes checked. Low and high model estimates pending |
 | 11 | The same complement in the periodic model | `th:central`, `cor:sw` | Open |
 | 12 | From central products to primes | Supporting argument | Open |
 | 13 | Large conductors or large Mellin frequencies | `lem:high` | Local character and subgroup estimates checked. Full lemma open |
@@ -82,3 +82,4 @@ An open section may contain checked intermediate results. Its full statement is 
 - §8, moving frequency window. `AlignedShift` and `WindowLift` convert the captured mass to a shared box correlation. `WindowJensen`, `MeanIndependent` and `MeanShare` take the two averages. `PacketLengths`, `FittingPackets` and `MovingWindow` check all scales and prove `Products.lemma_8_1`. `DoubleCauchy` supplies the weighted fourth moment for the bilinear application.
 - §13. `ShiftMatrix`, `FiberEnergy`, `Parabola`, `ZeroProducts` and `PrimitiveCube` prove the estimate for all conductors. `CubeRestriction` and `SubgroupBound` control a mixed cube. `DivisiblePatch` and `ScalePatch` change the ambient group. `SmoothDrift`, `PeriodicDrift`, `PeriodCube` and `SingleAtom` give the weighted character bound and the factor $1/l$ at one vertex.
 - §8, proof of Theorem 1.3. `ProductCorrelation` and `OverlappingInterval` give the Fourier expansion on the common interval. `TwinFrequencies`, `TwinSum` and `TwinAverage` keep the full moving mass. `FourthMean` returns to the bilinear average. `NormalizeSlopes`, `RotateSlopes` and `ThreeSlopes` prove the quantified conclusion and the stronger form in all three orders.
+- §10, `Insertion.eventual_window` and `Insertion.model_window` combine the bilinear and two model terms. `Insertion.absorption` keeps the sixth and seventh powers of the unknown norm. See [the full hypotheses](insertions.md).

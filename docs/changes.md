@@ -276,3 +276,7 @@ The [quadratic fiber argument](quadratic-fibers.md) gives the bound $\|f\|_{U^3}
 ### §8. Theorem 1.3
 
 For the close pairs in the fourth moment, apply the arithmetic–geometric mean inequality to the *two* frequencies before summing over the primed row. The two crossed terms have identical sums by symmetry. This gives the full window mass where the first edition uses its square root. With the new packet scales, `Products.three_slopes` saves $X^{-\delta}$ for $23\,176\,696\delta\le\gamma$ and $5\,948\,292\delta\le c$. See the [power table and proof](paired-frequencies.md). In particular `Products.strong_bilinear` covers $0<c\le\gamma/4$ and `Products.theorem_1_3` recovers the published result. The estimate treats every position of the small $U^2$ norm. Both dyadic normalizations, by the cardinalities and by $MN$, are explicit.
+
+### §10. Two insertions in the cubic moment
+
+The proof of the bound for the convolution uses the three slopes of §8. The proof for the model retains both powers of the unknown norm. Write $x=\|F\|_{U^3}$ and $u=\|F\|_{U^2}$. The insertion of the low part costs at most $\mathcal M^{1/4}u x^6$ and that of the high part costs at most $\|G\|_{U^3}x^7$. Absorption leaves the full saving of the high part in the bound for $x$. See [the calculation and the numerical choices](insertions.md). With the three estimates on the model as hypotheses, the verified composition permits $8\cdot10^{-12}$ in place of $3\cdot10^{-12}$. The proof of Proposition 9.1 still requires the model estimates.
