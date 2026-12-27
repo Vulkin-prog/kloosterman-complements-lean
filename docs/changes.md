@@ -260,3 +260,7 @@ For fixed $\alpha$ in the row, first put all exceptional partners $\beta$ into a
 ### §8. The translation average
 
 For $1\le U$, $M\le U$ and $32U\le p$, use the weights $|\sum_{j<k} e_p(jy)|^2/(kp)$ with $k=\lfloor p/(16U)\rfloor$. They have mass one and are at least $1/(128U)$ on $|y|\le U$. They replace the absolute geometric kernel in the mean square. Two frequencies interact only if their difference lifts to an integer of modulus at most $k$. Inside a moving window, multiplying that short difference by the row height removes the ambiguity by an integer. The neighbours of any frequency lie within $4S/(MN)$ of it, so there are at most $24CS$. The average of the squared Fourier coefficient of a horizontal difference is therefore bounded by $3072CS$ times the convolution of the squared coefficients. This removes $\log(2M)$ from that step.
+
+### §8. Averaging over products
+
+For a fixed nonzero multiplier the nonzero fibers of the map $(i,j)\mapsto \ell ij$ in the two integer windows have at most $48CS$ elements. The argument counts integer representatives of a residue and the divisors of each nonzero representative. At zero we use the total spectral mass directly. With $Q^2 B^{313}\|g\|_{U^2}^4\le 1$, the mean of the energy of the regular modes is at most $10^8 C^4 S^2/B$ under the window and packet hypotheses of §8. The center of a row may depend on its index.
