@@ -110,3 +110,7 @@ Sample the squared geometric sum at $t/T$ for $0\le t<T$, with normalization $T^
 ### §3. Sampling the second column
 
 Fix a compatible class and one lift $w_0$. Write $x=(v\cdot w_0)/(d|v|^2)$ and take nodes $n+t/T$ with $n$ integral. The complement for this node is $w_0+d(n-\operatorname{round}(x-t/T))v$. For each $t$ this lists every contributing complement once if $|n|\le K$, $|v|_\infty\ge L$, $|w|_\infty\le R$ on the support and $K\ge 2+2R/(dL)$. Averaging over $t$ with the positive kernel preserves the sum exactly. Only the subsequent replacement in the inequalities introduces an error.
+
+### §3. Joint boundary count without a divisor estimate
+
+A face with second normal $b=0$ cannot move. Otherwise, among first columns in the square of radius $S$, the condition $|b\cdot v|\le P$ allows at most $9SP$ columns by retaining one coordinate and the integral value $b\cdot v$. For each other column two grid labels meeting the same strip of half-width $W$ differ by at most $2TW/(dP)$. Thus for $L\ge 2TW/(dP)$, with $S,P,K,L\ge1$, the total number of column and grid pairs in the strip is at most $27SPKT+27S^2L$. This counts projected pairs directly. It avoids a separate arithmetic estimate for matrices meeting a fixed hyperplane.
