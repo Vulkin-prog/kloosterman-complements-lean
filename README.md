@@ -6,7 +6,7 @@ PDF SHA-256 · `2836d674cb6aa0b7163d06e31dd1a78a2842995e682736e6acc0690441a27fa0
 
 ## Working branch
 
-The [new estimates for three slopes in §8](docs/paired-frequencies.md) are awaiting Lean verification. These drafts are separate from the checked modules listed below.
+The [new estimates for three slopes in §8](docs/paired-frequencies.md) and the [two insertions in §10](docs/insertions.md) are awaiting Lean verification. These drafts are separate from the checked modules listed below.
 
 ## Formalization in progress
 
