@@ -4,6 +4,10 @@
 
 PDF SHA-256 · `2836d674cb6aa0b7163d06e31dd1a78a2842995e682736e6acc0690441a27fa0`
 
+## Working branch
+
+The [new estimates for three slopes in §8](docs/paired-frequencies.md) are awaiting Lean verification. These drafts are separate from the checked modules listed below.
+
 ## Formalization in progress
 
 Checked 9 of 17 numbered results. Theorem 1.1, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1 and 6.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 8 results are open. No Palomar submission has been made for this work.
