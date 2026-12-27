@@ -85,3 +85,5 @@ public import KloostermanComplements.LogSplit
 public import KloostermanComplements.LocalScale
 public import KloostermanComplements.RelativeBias
 public import KloostermanComplements.CentralCorollary
+public import KloostermanComplements.FrameBound
+public import KloostermanComplements.PrimeUnit

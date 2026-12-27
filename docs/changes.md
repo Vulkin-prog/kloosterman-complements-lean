@@ -358,3 +358,24 @@ $$
 Here $\lceil A\rceil_+$ is the nonnegative ceiling. One sufficient input exponent, without any effort to minimize it, is $8j+1$ on the factor's own scale. Set $Z=(\log Y)^2$ and $W=Z^j$. The conductor band above $W$ costs at most $MN Z^\ell/W$. Below $W$ use the primitive character with extra coprimality parameter $q$ itself. Cancellation removes the mean, the number of characters is at most $W^2$ and each costs at most $W$ times the progression error. Averaging $\tau(q)^B$ over the whole dyad costs only a fixed logarithmic power. The relative precision $1/W^4$ thus gives the same cost as for the upper band.
 
 The proof reuses [the divisor recurrence](https://github.com/Vulkin-prog/bilinear-sampling-lean/blob/777aaf2d00b02f57bdf23c3f2cc244663a3a67af/BilinearSampling/DivisorMoments.lean) and [the nonprincipal primitive lift](https://github.com/Vulkin-prog/bilinear-sampling-lean/blob/777aaf2d00b02f57bdf23c3f2cc244663a3a67af/BilinearSampling/SmallTwists.lean) from *Sampling* and the principal-character identity from *Numerators*.
+
+### Section 12. Amplification on the prime scales and the centre of each sum
+
+For the auxiliary scale $r$ write $Y=r^k$ with $k=6\cdot 10^{18}$. The
+local §4 bound applies with $\delta=284/k$. On $r^{k-200}\le M,N,Q\le
+r^{k+200}$, it gives a bound of $r^{2k-3124}$ for $0<|a|\le r$ if the
+Gowers norm of the first factor is at most $Y^{-140000000/k}$. Indeed
+$492800\cdot284=139955200$ and $11\cdot284=3124$. The proof uses the
+actual congruence sum of §4 and the same model on a prime cyclic group.
+
+The reduced-class means of $\theta$ and $\psi$ lie between
+$\theta(X)-\log q$ and $\psi(X)$. For the lower bound, every omitted
+prime divides $q$, so the omitted weight is at most
+$\sum_{d\mid q}\Lambda(d)=\log q$. This gives one argument for changing
+both main terms to $X/\varphi(q)$. The proof uses the two global bounds
+in `FixedPrime.MainTerms` and the estimate
+$\sum_{q\le X}1/\varphi(q)\le(1+\log X)^2$. It does not require an
+individual estimate for prime powers in each progression.
+
+These are steps towards Theorem 1.2. The distribution estimate for the
+centred sums and the maximum over real endpoints are separate steps.
