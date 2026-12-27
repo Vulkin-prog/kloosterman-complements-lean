@@ -38,3 +38,4 @@ public import KloostermanComplements.ThreeRows
 public import KloostermanComplements.SelectVertices
 public import KloostermanComplements.ParallelogramBound
 public import KloostermanComplements.SeparateTwice
+public import KloostermanComplements.ThreeShifts

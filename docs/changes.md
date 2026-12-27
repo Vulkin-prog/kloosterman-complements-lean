@@ -212,3 +212,13 @@ Independent choices may be removed one row at a time. For a nonnegative test the
 ### §5. Corollary 5.3
 
 The hypothesis $N\ge M\ge Z^{170}$ can be relaxed to $N\ge M\ge Z^{85}$. The final error can be taken to be $Z^{41}/(MN)$ in place of $Z^{43}/(MN)$, with the same $Q\le Z^{37}$. These changes hold simultaneously. For a count of at least $M^3/(CZ)$, put $B=100C$ with $C\ge1$. The excluded triples cost at most $32M^3/(BZ)$, including both gaps below $M/(BZ)$. For the tails $s_i$ retain the denominator in $|q_i s_i|\le Z^{47}/M^2$. If $e_i$ denotes the signed window error then $\gamma_i=i s_i-e_i$ satisfies $q_i(\gamma_i-b)\in\mathbb Z$ and $|q_i\gamma_i|\le3 Z^{47}/M$. Thus each difference multiplied by both denominators is integral and has modulus at most $6Z^{84}/M$. This identifies all four real lifts. With the product of the four denominators, each scaled tail has size at most $Z^{158}/M^2$. The parallelogram relation for the tails therefore holds over the reals. The reciprocal gap gives $|\gamma|\le40 B^2 Z^3/N$ and then $|q_a s_a|\le41 B^2 Z^{40}/(MN)$. The entire argument uses only one row denominator in the conclusion.
+
+### §6. Lemma 6.1
+
+The two separations work on any finite abelian group. The first entry may be an arbitrary indexed family $X_n$. The sheared family is $B(t)-L(nt)$ with arbitrary additive maps from the integers to the group. For positive integers $R\le T$, take any real $U\ge2RT$ and let $E_U$ be the average over the **integers** $|y|\le U$ of the three independent boxes on $\Delta_{L(y)} V$. Then
+$$
+\mathcal B_2(V)^{64}\le R^{-2}+\sqrt{23328\,U E_U/(TR)} .
+$$
+For $U=2RT$ the coefficient of $\sqrt{E_U}$ is 216. No injectivity of either map or primality of a modulus is required. The published window $8MR$ and $T=\lfloor M/400\rfloor$ give the explicit coefficient 12219 for $M\ge800$.
+
+For the fourth entry, group the four samples by the **integer** $v=t_0-t_2-t_1+t_2'$ before Cauchy. There are at most $6T$ labels. A pair with a common label gives a horizontal integer $y$ of modulus at most $2RT$, even when its image wraps in the group. Once the first sample quadruple is fixed, at most $6T^2/H$ second quadruples can give any such $y$ when the primitive direction has height at least $H$. This gives the local cost $108U/(TH)$. For fixed third index at most $1+54HR$ pairs remain exceptional. To see this, fix the larger signed primitive coordinate. Its absolute value bounds the other coordinate and divides the range for the common factor. Their product costs at most $9R$. The proof uses a free positive $H$ and also covers $E_U=0$.
