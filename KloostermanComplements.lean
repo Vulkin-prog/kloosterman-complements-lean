@@ -20,3 +20,4 @@ public import KloostermanComplements.NonzeroMode
 public import KloostermanComplements.BandIncidence
 public import KloostermanComplements.FixedContent
 public import KloostermanComplements.FullColumns
+public import KloostermanComplements.FourOnColumn

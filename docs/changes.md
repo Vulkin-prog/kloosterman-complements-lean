@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-Checked 2 of 17 numbered results. Theorem 1.1 and Proposition 2.1, including their stronger variants below, have complete proofs. The other 15 results are open. The published article is unchanged.
+Checked 3 of 17 numbered results. Theorem 1.1, Proposition 2.1 and Lemma 3.1 have complete proofs, including stronger variants. The other 14 results are open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -122,3 +122,16 @@ Take the constant mode before applying the triangle inequality over the second r
 ### §3. Shape of the support
 
 The finite reduction uses sup norms. The assumptions $|v|_\infty\ge Y/(2H_1)$, $|v|_\infty,|w|_\infty\le H_1Y$ are sufficient on the nonzero terms of determinant $D$. This includes the stated Euclidean restrictions. The partition uses four successive cuts on signed coordinates, assigning ties to the first successful cut. A content $h$ changes the two bounds for the first column by the exact factor $1/h$.
+
+### §3. Saving in Lemma 3.1
+
+Write $U=Y^{c/32}$ and $H=H_1$. The hypothesis gives $H\le U^2$, $U^{512}\le Y^{\rho_4}$ and $U^{1024}\le Y$. For each positive content $h$ use
+$$
+S=HY/h,\quad L=Y/(2Hh),\quad K=8hH^2/d,\quad T=\lceil U^{192}\rceil,\quad
+\delta=U^{-64},\quad A=U^{15}/h.
+$$
+The strip has half-width $8H^3Y/U^{64}$ and the cutoff for the value of its second normal is $Y/U^{32}$. Use $16TH^3/(dU^{32})$ as the label bound for the other columns. The finite estimate is in `Input.finite` with loss $V^{J+15}$, where $V\ge1$ dominates the divisor count of $|D|$ and the two logarithmic completion factors. For example, after the sum over compatible residues, the two terms in the constant mode cost at most an absolute multiple of
+$$
+ V^{J+14}Y^2 \left(H^4d\,U^{-17}+H^4U^{-15}\right).
+$$
+Both terms save $U^7$ and the other terms are smaller. Thus the bound holds with exponent $2-7c/32+\varepsilon$ for every $\varepsilon>0$, at the original heights and for the full stated interval of $c$. Taking $\varepsilon=5c/32$ removes the loss at the original exponent $2-c/16$ for fixed $c$. This improvement concerns the column lemma. It does not by itself change the asserted distribution level for primes.
