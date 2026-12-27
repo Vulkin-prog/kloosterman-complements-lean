@@ -29,3 +29,4 @@ public import KloostermanComplements.Doubles
 public import KloostermanComplements.TrimDoubles
 public import KloostermanComplements.MinorSize
 public import KloostermanComplements.FromThree
+public import KloostermanComplements.Periodic

@@ -161,3 +161,9 @@ $$
 \Delta\mid a^2\gcd(m,r)(r'_1-r'_2).
 $$
 This gives spacing at least $L/(H^5x^2)$ in $r'$. The total number of terms with coincident directions across the two representations is at most $Y^2L^3 x^{737}$. The three squares now give $S\le Y^2/x^{11}$ **provided** the sum on four distinct directions satisfies the same upper bound in modulus as this last counting bound.
+
+Use the eight linear coordinates $m,m',q,Q,n,n',t,t'$ for each representation. Allow the denominator to have either sign and multiply the two interval tests by its square. A period for one representation is the absolute value of
+$$
+(\Delta\ell pp'rr')\,(a\ell pp'r^2(r')^2).
+$$
+The first factor clears every denominator. The second preserves the integrality tests modulo $r,r^2,r',(r')^2$, the common divisor tests and the exclusions involving the primes. For a pair of representations use the product of their periods. On the determinant surface the resulting residue condition together with the interval cuts is equivalent in both directions to membership in the original set of terms with this label.
