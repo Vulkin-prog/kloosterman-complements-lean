@@ -76,3 +76,13 @@ $$
   \sigma<\frac{11}{24(2\cdot4^r+1)},\qquad \kappa>\sigma .
 $$
 The choice $\sigma=R/5$, $\kappa=13R/64$ improves both exponents of the published theorem ($R/7$, $5R/14$). The original exponents are also checked directly. Neither limiting endpoint is asserted.
+
+## §3 · A single Fourier expansion for the whole box
+
+For a field of $p$ elements a complete four-form correlation with a linear character has modulus bounded by $p^2\|f_1\|_{U^3}$. The first form must be independent of each of the others. Any two independent rows among the last three absorb the character. The proof of the untwisted estimate applies to any number of rows.
+
+For a real linear wave on an integer interval $[-S,S]$, $S\ge1$, the normalized Fourier coefficients modulo $p$ have total absolute value at most
+$$
+  3S/p+4(1+2(1+\log p)).
+$$
+The nearest frequency costs the length divided by $p$. At every other frequency the chord estimate and the geometric sum suffice, with no bound on the number of periods in the interval. This avoids partitioning the two-dimensional box into injective rectangles. A linear congruence costs one, while an additional integer cut on a row of absolute value at most $M$ costs at most $1+2(1+\log(2M+1))$.
