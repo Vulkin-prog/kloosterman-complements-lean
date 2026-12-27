@@ -6,7 +6,7 @@ PDF SHA-256 · `2836d674cb6aa0b7163d06e31dd1a78a2842995e682736e6acc0690441a27fa0
 
 ## Formalization in progress
 
-Checked 4 of 17 numbered results. Theorem 1.1, Propositions 2.1 and 4.1 and Lemma 3.1 have complete proofs, including stronger variants. The other 13 results are open. No Palomar submission has been made for this work.
+Checked 5 of 17 numbered results. Theorem 1.1, Propositions 2.1 and 4.1 and Lemmas 3.1 and 5.1 have complete proofs, including stronger variants. The other 12 results are open. No Palomar submission has been made for this work.
 
 The main estimates concern arbitrary bounded weights on integral linear forms, a bilinear average of three finite-field translates, and the level $1/2+10^{-17}$ for primes in **one fixed nonzero residue class**. In the last estimate the maximum is over the endpoint. The modulus may be any positive integer coprime to that class within the indicated range.
 
@@ -15,6 +15,8 @@ For $R=4^{-r}$ the power saving in Theorem 1.1 increases from $R/7$ to $R/5$, wh
 For four rational forms in Lemma 3.1, the saving increases from $c/16$ to $7c/32$ up to an arbitrarily small loss in the exponent. The published exponent $c/16$ also holds without that loss for each fixed $c>0$.
 
 In Proposition 4.1 the new argument keeps both original moduli at all three squares. At the same $U^3$ threshold it allows the range $Y^{1\pm125\eta/44}$ and saves $25\eta/4$ in the exponent, with $\eta=10^{-17}$. It also allows the nonzero right-hand side to grow with $Y$.
+
+In Lemma 5.1 the common denominator still satisfies $q\le Z^{37}$. The error decreases to $Z^{47}/M^2$, and the result holds already for $M\ge Z^{49}$.
 
 See the [proof map](docs/proof-map.md) and the [record of changes and limitations](docs/changes.md).
 

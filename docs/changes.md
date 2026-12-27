@@ -198,3 +198,9 @@ $$
 \|q\mu\|_{\mathbb T}\le 10^{16}D^7 w/M.
 $$
 The denominator exponent is unchanged. The two error exponents fall from 13 and 14 to 7, and the hypotheses on the length and width weaken. After selecting common differences of density at least $1/(4D^2)$ and one common multiplier, the leading coefficient costs $D^6$. A final application of the linear bound costs just one more factor of $D$.
+
+### §5. Lemma 5.1
+
+For a fixed constant $C\ge1$ put $B=CZ$. Assume both errors are at most $B/M$ and the number of pairs is at least $M^2/B$. Use both selections on rows of degree at least $M/(4B)$. Counting very close pairs against the **actual degree** gives a lower gap $L/(400B)$ at scale $L$. Use $L=400B$ first and $L=M/B^8$ second. At least $M/(10^7B^5)$ rows remain. The improved affine recurrence prevents wrapping at the second scale. It gives an affine approximation to $r f(y)$ with error at most $320000 B^{11}/M^2$. The quadratic window has width $10^6B^{11}/M$. For $B\ge10^{100}$ and $M\ge B^{48}$ the resulting denominator and error are at most $10^{68}B^{36}$ and $10^{73}B^{46}/M^2$.
+
+For all sufficiently large $Z$ depending on $C$, one may thus replace $M\ge Z^{100}$ with $M\ge Z^{49}$ and $Z^{87}/M^2$ with $Z^{47}/M^2$ simultaneously. The same denominator works throughout the selected subset. Frequencies are arbitrary real lifts and \`Near\` expresses distance from an integer, so these assertions descend to the circle.
