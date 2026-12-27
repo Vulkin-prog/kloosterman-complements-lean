@@ -180,3 +180,11 @@ Y^{1-5\delta}\le M,N,Q\le Y^{1+5\delta},\qquad
 S\le Y^{2-11\delta}.
 $$
 The field function may be any 1-bounded extension agreeing with $F$ on the dyad and obeying the norm bound. The prime field range is unchanged. For the published threshold $c=280000\eta$ take $\delta=25\eta/44$. This increases the admissible half-width from $5\eta/2$ to $125\eta/44$ and the saving from $2\eta$ to $25\eta/4$. The proof uses the column estimate of §3 with its uniform constants. No improvement to the level of distribution is asserted here.
+
+### §5. Linear recurrence
+
+Let $D$ be the reciprocal density. For at least $M/D$ hits of $\|un+v\|_{\mathbb T}\le w$ on $|n|\le2M$ assume $M\ge12D$ and $4096Dw\le1$. Dirichlet approximation gives a reduced fraction $p/q$ with $q\le16M$ and $|qu-p|\le1/(16M)$. The integer $pn-q\,{\rm round}(un+v)$ ranges over an interval of length at most $1/4+2qw$. Hits at the same value are spaced by multiples of $q$. Counting these levels gives $q\le1024D$, so the interval contains just one occupied integer. The hits span at least $Mq/(12D)$, giving
+$$
+\|qu\|_{\mathbb T}\le 24Dw/M.
+$$
+This saves a factor of $D$ in the error. Integer translation gives the same estimate on an interval of length $4M$ with integral centre.
