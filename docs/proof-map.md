@@ -14,7 +14,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 7 | Two tetrahedra of frequencies | `prop:tetra` | 7.1 checked |
 | 8 | Three slopes at a product spacing | `lem:spread` | 8.1 checked |
 | 9 | A model for a convolution | `prop:model` | Open |
-| 10 | Two insertions in a cube of order three | Supporting argument | Mixed cubes and the low envelope checked. Application to the convolution model pending |
+| 10 | Two insertions in a cube of order three | Supporting argument | Checked from the two model inputs in §9 |
 | 11 | The same complement in the periodic model | `th:central`, `cor:sw` | Open |
 | 12 | From central products to primes | Supporting argument | Open |
 | 13 | Large conductors or large Mellin frequencies | `lem:high` | 13.1 checked, including all measurable restrictions |
@@ -85,3 +85,4 @@ An open section may contain checked intermediate results. Its full statement is 
 - §10, `Insertion.eventual_window` and `Insertion.model_window` combine the bilinear and two model terms. `Insertion.absorption` keeps the sixth and seventh powers of the unknown norm. See [the full hypotheses](insertions.md).
 - §10, `Peaks.covers_sum` and `Peaks.envelope_bill` give [the cubic cost](periodic-envelope.md). `Peaks.atom_primitive` checks the Gauss-sum input, including conductor one.
 - §13. `Mellin.smooth_high` treats the original character expansion with a fixed compactly supported cutoff. `Mellin.lemma_thirteen_eventual` gives the normalized version. `Mellin.insert_large` controls one insertion with exponent $1/16$. See [the exponent calculation](large-mellin.md).
+- §10. `Model.raw_transfer` takes a Mellin expansion with the mass bound and a Fourier approximation. The conclusion includes pointwise control, the two cubic exponents, and restriction to every cyclic interval, with the factor $1+2(1+\log p)$. `Model.convolution_le` uses the ordinary integer product and a divisor count.

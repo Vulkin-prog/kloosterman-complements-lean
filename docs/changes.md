@@ -288,3 +288,7 @@ For the small-parameter term the square sum of the common envelope costs $Z^3 X^
 ### §13. Large conductors or large Mellin frequencies
 
 The full saving becomes $Z^{-1/128}$, compared with $Z^{-1/75264}$ in the first edition. Expand only the vertex at the origin. A change of ambient modulus preserves the factor $1/l$ and gives a multiple of the conductor on the subgroup. This avoids a common period for eight characters and the large common divisor case. The real estimate uses monotone finite differences on the actual cyclic group. The resulting bound for the eighth power costs $(1+\log m)^2/|t|$ and an endpoint term for the two zero increments. See [the full statement and proof](large-mellin.md).
+
+### §10. Reassembly
+
+[`Model.raw_transfer`](../KloostermanComplements/FromMellin.lean) removes the two insertion hypotheses in the preliminary calculation. It requires the coefficient formula with its mass bound and the Fourier estimate from §9. These are explicit inputs. Both $8\cdot10^{-12}$ and the original $3\cdot10^{-12}$ are retained. The bound covers cyclic intervals with the explicit loss $1+2(1+\log p)$.
