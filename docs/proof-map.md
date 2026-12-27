@@ -13,8 +13,8 @@ An open section may contain checked intermediate results. Its full statement is 
 | 6 | Separating two directions with a common shift | `lem:shifts` | 6.1 checked |
 | 7 | Two tetrahedra of frequencies | `prop:tetra` | 7.1 checked |
 | 8 | Three slopes at a product spacing | `lem:spread` | 8.1 checked |
-| 9 | A model for a convolution | `prop:model` | Open |
-| 10 | Two insertions in a cube of order three | Supporting argument | Checked from the two model inputs in §9 |
+| 9 | A model for a convolution | `prop:model` | Character formula, coefficient mass and maximum checked. Fourier approximation open |
+| 10 | Two insertions in a cube of order three | Supporting argument | Checked from the remaining Fourier estimate in §9 |
 | 11 | The same complement in the periodic model | `th:central`, `cor:sw` | Open |
 | 12 | From central products to primes | Supporting argument | Open |
 | 13 | Large conductors or large Mellin frequencies | `lem:high` | 13.1 checked, including all measurable restrictions |
@@ -87,3 +87,4 @@ An open section may contain checked intermediate results. Its full statement is 
 - §13. `Mellin.smooth_high` treats the original character expansion with a fixed compactly supported cutoff. `Mellin.lemma_thirteen_eventual` gives the normalized version. `Mellin.insert_large` controls one insertion with exponent $1/16$. See [the exponent calculation](large-mellin.md).
 - §10. `Model.raw_transfer` takes a Mellin expansion with the mass bound and a Fourier approximation. The conclusion includes pointwise control, the two cubic exponents, and restriction to every cyclic interval, with the factor $1+2(1+\log p)$. `Model.convolution_le` uses the ordinary integer product and a divisor count.
 - §9, character formula. `Model.induced_gauss` and `Model.ramanujan_conductor` allow shared factors and conductor one. `Model.resolve_kernel` and `Model.kernel_slots` sum over a disjoint family. `Model.slot_integral` and `Model.smooth_model` identify the expansion with the same additive kernel for each input weight.
+- §9, [mass bound](hybrid-mass.md). `Model.hybrid_exact` averages the logarithmic grid from *Variance*. `Model.partition_slabs` and `Model.factor_restricted` decompose divisibility. `Model.mass_bound` retains all factors. `Model.standard_formula`, `Model.standard_maximum` and `Model.reduce_to_fourier` use the actual additive model at the paper's scales.
