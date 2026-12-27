@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-Checked 12 of 17 numbered results. Theorems 1.1 and 1.3, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 5 results are open. The published article is unchanged.
+Checked 13 of 17 numbered results. Theorems 1.1 and 1.3, Propositions 2.1, 4.1, 7.1 and 9.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 4 results are open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -314,3 +314,9 @@ Indeed, if all differences of distinct indices in this cell have absolute value 
 ## §9. The discrete response
 
 [The new proof](discrete-fourier.md) works with integer displacements. Poisson summation normalizes one linearized expression exactly. Simultaneous translation of input and output keeps the phase fixed. A single difference in the displacement handles all the distant fractions. [The resulting Fourier bound](../KloostermanComplements/QuantitativeFourier.lean) is uniform in the real frequency and keeps the parameters free under the displayed inequalities.
+
+## §§9 and 10. Proposition 9.1
+
+[The transfer to the cycle](../KloostermanComplements/CircleFourier.lean) keeps the unnormalized transform on real frequencies distinct from the normalized transform on the finite field. The latter is a sample divided by the modulus. [Expanding the interval](../KloostermanComplements/IntervalCircle.lean) costs at most $1+2(1+\log p)$ for the continuum estimate. The integer cutoff is $\lfloor X^{1/600}\rfloor$, while the height remains $X^{1/300}$. [The rounding estimates](../KloostermanComplements/FourierScale.lean) cover both parameters.
+
+[The conclusion](../KloostermanComplements/ConvolutionApproximation.lean) takes any $\varepsilon>0$ and supplies a positive coefficient exponent. At all sufficiently large scales it gives the supremum and Fourier bounds with the requested $\varepsilon$ loss. It proves the cubic bound with exponent $8\cdot10^{-12}$, and the same bound times the interval cost on every cyclic interval, even one crossing zero. In particular the interval bound at the published exponent $3\cdot10^{-12}$ needs no logarithmic factor. The cut-off $\Psi$ need only be continuously differentiable. [Explicit smooth functions](../KloostermanComplements/ModelWindows.lean) meet the original support and plateau conditions.

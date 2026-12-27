@@ -13,8 +13,8 @@ An open section may contain checked intermediate results. Its full statement is 
 | 6 | Separating two directions with a common shift | `lem:shifts` | 6.1 checked |
 | 7 | Two tetrahedra of frequencies | `prop:tetra` | 7.1 checked |
 | 8 | Three slopes at a product spacing | `lem:spread` | 8.1 checked |
-| 9 | A model for a convolution | `prop:model` | Character formula, coefficient mass and maximum checked. Fourier approximation open |
-| 10 | Two insertions in a cube of order three | Supporting argument | Checked from the remaining Fourier estimate in §9 |
+| 9 | A model for a convolution | `prop:model` | 9.1 checked, including all intervals |
+| 10 | Two insertions in a cube of order three | Supporting argument | Checked, including transfer to the actual model |
 | 11 | The same complement in the periodic model | `th:central`, `cor:sw` | Open |
 | 12 | From central products to primes | Supporting argument | Open |
 | 13 | Large conductors or large Mellin frequencies | `lem:high` | 13.1 checked, including all measurable restrictions |
@@ -90,3 +90,4 @@ An open section may contain checked intermediate results. Its full statement is 
 - §9, [mass bound](hybrid-mass.md). `Model.hybrid_exact` averages the logarithmic grid from *Variance*. `Model.partition_slabs` and `Model.factor_restricted` decompose divisibility. `Model.mass_bound` retains all factors. `Model.standard_formula`, `Model.standard_maximum` and `Model.reduce_to_fourier` use the actual additive model at the paper's scales.
 - §9, minor arcs. `FourierModel.Minor.cell` counts the visits of a real rotation using an integral determinant. `Minor.sieve` and `Minor.rectangle_bound` give cancellation. `Minor.moving_prefix` allows varying cutoffs. `Data.minor` and `Data.weighted_minor` cover the original convolution.
 - §9, [discrete response](discrete-fourier.md). `FourierModel.model_dft` resolves the smoothed series. `WindowTest.normalize`, `Parameters.variation`, `central_near` and `Parameters.distant` treat the resulting sum. `fourier_estimate` works for general finite input series with controlled prefixes. `Data.fourier` gives a finite bound with explicit constants for the convolution.
+- §§9 and 10. `FourierModel.circle_input`, `circle_model`, `circle_interval` and `cycle_sample` identify the paper’s transforms. `eventual_fourier` and `approximation` complete the estimates. `proposition_9_1` includes the loss-free restricted consequence at the published exponent. `windows` and `cycle_exists` supply admissible auxiliary choices.
