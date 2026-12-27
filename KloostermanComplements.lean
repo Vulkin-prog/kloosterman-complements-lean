@@ -62,3 +62,4 @@ public import KloostermanComplements.ActualModel
 public import KloostermanComplements.MinorControl
 public import KloostermanComplements.QuantitativeFourier
 public import KloostermanComplements.ModelWindows
+public import KloostermanComplements.MajorEntry

@@ -15,7 +15,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 8 | Three slopes at a product spacing | `lem:spread` | 8.1 checked |
 | 9 | A model for a convolution | `prop:model` | 9.1 checked, including all intervals |
 | 10 | Two insertions in a cube of order three | Supporting argument | Checked, including transfer to the actual model |
-| 11 | The same complement in the periodic model | `th:central`, `cor:sw` | Open |
+| 11 | The same complement in the periodic model | `th:central`, `cor:sw` | Rational twist checked. Both results open |
 | 12 | From central products to primes | Supporting argument | Open |
 | 13 | Large conductors or large Mellin frequencies | `lem:high` | 13.1 checked, including all measurable restrictions |
 | 14 | The estimates with at most three intervals | `lem:intervals` | Open |
@@ -91,3 +91,4 @@ An open section may contain checked intermediate results. Its full statement is 
 - §9, minor arcs. `FourierModel.Minor.cell` counts the visits of a real rotation using an integral determinant. `Minor.sieve` and `Minor.rectangle_bound` give cancellation. `Minor.moving_prefix` allows varying cutoffs. `Data.minor` and `Data.weighted_minor` cover the original convolution.
 - §9, [discrete response](discrete-fourier.md). `FourierModel.model_dft` resolves the smoothed series. `WindowTest.normalize`, `Parameters.variation`, `central_near` and `Parameters.distant` treat the resulting sum. `fourier_estimate` works for general finite input series with controlled prefixes. `Data.fourier` gives a finite bound with explicit constants for the convolution.
 - §§9 and 10. `FourierModel.circle_input`, `circle_model`, `circle_interval` and `cycle_sample` identify the paper’s transforms. `eventual_fourier` and `approximation` complete the estimates. `proposition_9_1` includes the loss-free restricted consequence at the published exponent. `windows` and `cycle_exists` supply admissible auxiliary choices.
+- §11. [Projection on one rational phase](projected-phases.md). `Central.projected_energy`, `small_mode`, `twist_major`, `inner_bound`, `major_window`, `lift_phase`, `Columns.one_gap` and `Range.rational_phase` apply the two-coordinate estimate on the full range of moduli.

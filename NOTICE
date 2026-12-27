@@ -34,3 +34,9 @@ The line references below refer to that last revision.
 Imports and namespaces are adapted to Lean 4.37.1. The box moment is
 redefined recursively. The local statement on cons uses a common
 coordinate type. The Apache license text is in LICENSE.
+
+The imported FreeNumerator and PrimeVariance libraries by Brice Pouly
+are used for conductor projections, Gauss sums, the large sieve, Poisson
+summation, and elementary arithmetic estimates. Both are Apache-2.0.
+https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa
+https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
