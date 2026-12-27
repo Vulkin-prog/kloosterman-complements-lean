@@ -246,3 +246,7 @@ $$
 D^{-1}+D^{14}S^3\left(D^{-j}+\mathcal E_{D^{1+37j}}(U)\right)^{1/2}.
 $$
 Here the subscript specifies the denominator cap in the paper's definition of the energy. The choice $j=32$ retains the published cap and saves a factor $S$ in the second term. Lean also verifies the continuous tradeoff in `Spectrum.optimized`, the original $S^4$ bound in `Spectrum.proposition_7_1`, and the lengths including rounding in `Spectrum.at_paper_scales`.
+
+### §8. Minor packets
+
+In the two Cauchy steps, it suffices to check each invariance separately on the support of the initial function. Once the first square has been taken, a nonzero product certifies that both rows are in that support. This gives a direct check of wraparound on the cylinder. For a packet of radius $r$ in $q\xi/p$ use the contractive filter of §7. A nonzero inner product of two differences requires a common Fourier mode. Its two possible centres differ by at most $8r$ modulo one. Under the hypotheses of `Products.minor_total`, including $Z=B^4$, $M'\ge Z^{85}$ and exclusion of approximations to accuracy $Z^{41}/(M'N)$, the sum of the packet masses is at most $6600M'/B$.

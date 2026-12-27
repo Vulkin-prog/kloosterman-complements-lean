@@ -45,3 +45,4 @@ public import KloostermanComplements.TetrahedronCS
 public import KloostermanComplements.FrameCount
 public import KloostermanComplements.DyadicVolume
 public import KloostermanComplements.DyadicScales
+public import KloostermanComplements.PacketBound
