@@ -36,3 +36,4 @@ public import KloostermanComplements.QuadraticReturn
 public import KloostermanComplements.IncidenceBound
 public import KloostermanComplements.ThreeRows
 public import KloostermanComplements.SelectVertices
+public import KloostermanComplements.ParallelogramBound
