@@ -135,3 +135,17 @@ $$
  V^{J+14}Y^2 \left(H^4d\,U^{-17}+H^4U^{-15}\right).
 $$
 Both terms save $U^7$ and the other terms are smaller. Thus the bound holds with exponent $2-7c/32+\varepsilon$ for every $\varepsilon>0$, at the original heights and for the full stated interval of $c$. Taking $\varepsilon=5c/32$ removes the loss at the original exponent $2-c/16$ for fixed $c$. This improvement concerns the column lemma. It does not by itself change the asserted distribution level for primes.
+
+### §4. Direct tests with unreduced moduli
+
+Use the original positive moduli $q,Q$ and denote the second argument by $t$. Redefine $r$ by $rn=qp-Q\ell$. For $mn\equiv a\bmod q$ put $b=pm-r((mn-a)/q)$. Then $qb=Q\ell m+ar$. If $tn\equiv a\bmod Q$ with $(a,Q)=1$, the integer $Q$ divides $q(pt-b)$ and therefore $rn(pt-b)$. Since $(n,Q)=1$, the quotient $k=r(pt-b)/Q$ is integral. Conversely, when the two displayed relations for $b$ and $k$ hold, the identities
+$$
+r(mn-a)=q(pm-b),\qquad r^2(tn-a)=Q(qk+r\ell(m-t))
+$$
+give exact tests modulo $r$ and $r^2$ for the original congruences, for every $r\ne0$. They apply regardless of the common factors of $q$ and $Q$.
+
+Take $\Delta=mb'-m'b$ with the common prime $\ell$. At $\Delta\ne0$ the two relations for $b,b'$ are equivalent to
+$$
+\Delta q=a(r'm-rm'),\qquad \Delta\ell Q=a(r'b-rb').
+$$
+The second arguments become rational linear forms on $(b,b')$. Their numerator determinant is nonzero exactly when $rp't'\ne r'pt$. Thus the calculation needs neither Bézout coordinates for the reduced moduli nor division of the column determinant by $a$. The price is a larger parameter $k$.

@@ -21,3 +21,5 @@ public import KloostermanComplements.BandIncidence
 public import KloostermanComplements.FixedContent
 public import KloostermanComplements.FullColumns
 public import KloostermanComplements.FourOnColumn
+public import KloostermanComplements.DirectMinor
+public import KloostermanComplements.KeyPairs
