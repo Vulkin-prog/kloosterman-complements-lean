@@ -1,0 +1,17 @@
+Kloosterman fractions with weights on linear forms and primes in a fixed residue class
+Brice Pouly. Original paper, version 1 (CC BY 4.0)
+https://doi.org/10.5281/zenodo.25686544
+Hexagon identifier reported by the author · 2612.09287v1
+
+New Lean code is licensed under Apache-2.0.
+The formalization was prepared with substantial assistance from OpenAI Codex (GPT-6).
+Dependencies retain their licenses and authorship.
+
+KloostermanComplements/Seed.lean
+Brice Pouly, Complements.lean (2026), CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/Vulkin-prog/liouville-chowla-c0/blob/b86ba3ac0c0ad2b59309dcff569898f524e62cd8/recherche/complements/Complements.lean
+Original SHA-256 · ff69339a79d595cc4e442c760e5eaf14b417424a2b03a74bc6fa7dee3640d733
+The initial checks are adapted to the Lean 4.37.1 module system.
+The original attribution and scope statement are preserved.
+The diagnostic commands are kept outside the proof library.
