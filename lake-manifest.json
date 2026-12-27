@@ -3,6 +3,66 @@
   "packagesDir": ".lake/packages",
   "packages": [
     {
+      "url": "https://github.com/Vulkin-prog/bilinear-sampling-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "777aaf2d00b02f57bdf23c3f2cc244663a3a67af",
+      "name": "BilinearSampling",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "777aaf2d00b02f57bdf23c3f2cc244663a3a67af",
+      "inherited": false,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/Vulkin-prog/two-prime-residues-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "d10c6c135cae8eb9598592ce1e4bd730a51b7ca0",
+      "name": "PrimeResidues",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "d10c6c135cae8eb9598592ce1e4bd730a51b7ca0",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/Vulkin-prog/elliott-halberstam-windows-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "4efb3b705af54850a096b06076dcd656c5898155",
+      "name": "EHWindows",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "4efb3b705af54850a096b06076dcd656c5898155",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/Vulkin-prog/kloosterman-numerators-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "10eb0438cc093ea16e70c6c03ead90046f72bcfa",
+      "name": "KloostermanNumerators",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "10eb0438cc093ea16e70c6c03ead90046f72bcfa",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/Vulkin-prog/prime-variance-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "ee507c1dca1c2d8ad825ade691d9069d1abea1ce",
+      "name": "PrimeVariance",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "ee507c1dca1c2d8ad825ade691d9069d1abea1ce",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
       "url": "https://github.com/leanprover-community/mathlib4.git",
       "type": "git",
       "subDir": null,

@@ -6,7 +6,7 @@ PDF SHA-256 · `2836d674cb6aa0b7163d06e31dd1a78a2842995e682736e6acc0690441a27fa0
 
 ## Formalization in progress
 
-The 20 initial identities and the lift and phase assertions of §2 are checked. The 17 numbered estimates remain open. No Palomar submission has been made for this work.
+The original finite identities, determinant lifts, phase independence and the complete rectangular average in §2 are checked. The 17 numbered estimates remain open. No Palomar submission has been made for this work.
 
 The main estimates concern arbitrary bounded weights on integral linear forms, a bilinear average of three finite-field translates, and the level $1/2+10^{-17}$ for primes in **one fixed nonzero residue class**. In the last estimate the maximum is over the endpoint. The modulus may be any positive integer coprime to that class within the indicated range.
 
@@ -21,4 +21,4 @@ lake exe cache get
 lake build
 ```
 
-Brice Pouly. Prepared with substantial assistance from OpenAI Codex (GPT-6). New Lean code is licensed under Apache-2.0. See [NOTICE](NOTICE) for the adapted CC BY 4.0 material.
+Brice Pouly. Prepared with substantial assistance from OpenAI Codex (GPT-6). New Lean code is licensed under Apache-2.0. See [NOTICE](NOTICE) for the adapted material and dependency credits.

@@ -15,3 +15,22 @@ Original SHA-256 · ff69339a79d595cc4e442c760e5eaf14b417424a2b03a74bc6fa7dee3640
 The initial checks are adapted to the Lean 4.37.1 module system.
 The original attribution and scope statement are preserved.
 The diagnostic commands are kept outside the proof library.
+
+Selected imports of Brice Pouly’s BilinearSampling (Apache-2.0) use
+the Gowers moment and reciprocal phase estimates from the library.
+https://github.com/Vulkin-prog/bilinear-sampling-lean/tree/777aaf2d00b02f57bdf23c3f2cc244663a3a67af
+Credits for the OpenAI cube lemmas are preserved in that dependency.
+
+KloostermanComplements/RectangleCS.lean uses portions of OpenAI's
+Quasipolynomial Bounds for Arithmetic Progressions, Apache License 2.0.
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/Progressions
+Via the ordinary-chowla port of Vlado Vojdanovski and the source at
+https://github.com/Vulkin-prog/affine-elliott-lean/tree/0ab1014590b54c25ad1ccee5bb29ad43281ac785/OAI/Combinatorics/Progressions
+The line references below refer to that last revision.
+  Estimates/ShiftTestingGowers.lean            23–25
+  Polynomial/PhasePreservingCauchySchwarz.lean 19–40
+  Geometry/BoxDifferenceHom.lean              27–36, 50–68
+  Geometry/BoxCornerMean.lean                 19–58, 174–215, 312–355
+Imports and namespaces are adapted to Lean 4.37.1. The box moment is
+redefined recursively. The local statement on cons uses a common
+coordinate type. The Apache license text is in LICENSE.
