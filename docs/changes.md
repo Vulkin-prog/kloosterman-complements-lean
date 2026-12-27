@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-The original finite identities, determinant lifts, phase independence and the complete rectangular average in §2 are checked. The 17 numbered estimates remain open. The published article is unchanged.
+The original finite identities, determinant lifts, phase independence, complete rectangular average and nonparallel integer sum in §2 are checked. The 17 numbered estimates remain open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -19,3 +19,11 @@ On a finite field $K$ take a primitive additive character $\psi$ and $c\ne 0$. T
 The absolute value of this mean raised to $2^{m+j}$ is at most $(2\cdot2^j+2^{m+2})/|K|$. For $m=j=r$ this is $6\cdot 2^r/|K|$ at power $4^r$. The proof keeps the phase through iterated Cauchy–Schwarz, using the box inequality credited in [NOTICE](../NOTICE). Each independent pair of samples becomes a base and a difference. After treating the first block a pole makes the entire slice zero. Off the poles the slice is a single reciprocal phase with coefficient $c$ times an alternating sum of inverses. The probability of a zero alternating sum and the uniformity moment for each nonzero coefficient are bounded using the results of [BilinearSampling](https://github.com/Vulkin-prog/bilinear-sampling-lean/tree/777aaf2d00b02f57bdf23c3f2cc244663a3a67af). This gives an explicit bound without evaluating the second exceptional set anew.
 
 The estimate here concerns the finite field average. The translation to the integer sum has a boundary cost.
+
+## §2 · Returning to an integer region
+
+The finite result applies to any set of integer points inside $[-L,L]^2$ containing all integer points of every segment joining two of its elements. This includes the intersection of the box with an arbitrary convex region. Each horizontal or vertical section has at most one outgoing endpoint under a unit step. A shift with coordinates at most $D$ in absolute value costs at most $12LD$ for $L\ge1$. There is no perimeter regularity assumption.
+
+For two independent residue rows $u,v$ and two families of $r$ linear weights with integer coefficients of absolute value at most $R$, assume that the rows in each family reduce to nonzero multiples of one of the two directions. An integer step perpendicular to its row and divisible by $d$ can induce any prescribed displacement in the other coordinate over the field. Its size in each coordinate is at most $pdR$. The proof chooses the residue of the required scalar directly, so the complete averages use the desired uniform coordinates from the start. All weight functions and the extra factor modulo $d$ have modulus at most one, and $p$ does not divide $d$.
+
+The off-diagonal sum is bounded by $9L^2(6\cdot 2^r/p)^{1/4^r}+24rLpdR$. This is a finite inequality. In the application the rows and directions still have to be produced by the two integer bases.

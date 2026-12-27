@@ -3,3 +3,4 @@ module
 public import KloostermanComplements.Seed
 public import KloostermanComplements.Position
 public import KloostermanComplements.ProductPole
+public import KloostermanComplements.WeightedKernel

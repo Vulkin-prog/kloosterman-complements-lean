@@ -103,6 +103,52 @@ theorem slide_cubes (hj : 0 < j) (f : K → (Fin m → K) → ℂ) (u : K) :
   | zero => omega
   | succ j => simp only [slide_step, Fintype.expect_const]
 
+section Joining
+variable {α : Type*}
+
+def join (b : Fin m → α) : {j : ℕ} → (Fin j → α) → Fin (m+j) → α
+  | 0, _ => b
+  | j+1, a => Fin.cons (a 0) (join b (j := j) (fun i => a i.succ))
+
+@[simp] theorem join_front (a : Fin j → α) (b : Fin m → α) (i : Fin j) :
+    join b a (front m j i) = a i := by
+  induction j with
+  | zero => exact i.elim0
+  | succ j ih =>
+    cases i using Fin.cases with
+    | zero => simp [join, front]
+    | succ i => simpa only [join,front,Fin.cons_succ] using ih (fun i => a i.succ) i
+
+@[simp] theorem join_back (a : Fin j → α) (b : Fin m → α) (i : Fin m) :
+    join b a (back m j i) = b i := by
+  induction j with
+  | zero => rfl
+  | succ j ih => simpa only [join,back,Fin.cons_succ] using ih (fun i => a i.succ)
+
+theorem covered (i : Fin (m+j)) :
+    (∃ h, i = front m j h) ∨ ∃ h, i = back m j h := by
+  induction j with
+  | zero => exact Or.inr ⟨i,rfl⟩
+  | succ j ih =>
+    cases i using Fin.cases with
+    | zero => exact Or.inl ⟨0,rfl⟩
+    | succ i =>
+      rcases ih i with ⟨h,rfl⟩ | ⟨h,rfl⟩
+      · exact Or.inl ⟨h.succ,by simp [front]⟩
+      · exact Or.inr ⟨h,rfl⟩
+
+@[to_additive]
+theorem prod_halves [CommMonoid α] (m j : ℕ) (f : Fin (m+j) → α) :
+    (∏ i, f i) = (∏ i, f (front m j i)) * ∏ i, f (back m j i) := by
+  induction j with
+  | zero => simp [back]
+  | succ j ih =>
+    refine (Fin.prod_univ_succ (n := m+j) f).trans ?_
+    rw [ih, Fin.prod_univ_succ (n := j)]
+    simp only [front, back, Fin.cons_zero, Fin.cons_succ, mul_assoc]
+
+end Joining
+
 end Rectangles
 
 end
