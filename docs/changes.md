@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-The lift and phase identities, complete rectangular average, nonparallel integer estimate and index-$p$ geometry in §2 are checked. The 17 numbered estimates remain open. The published article is unchanged.
+The lift and phase identities, complete rectangular average, nonparallel integer estimate, partition of lines and two-period correction in §2 are checked. The 17 numbered estimates remain open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -33,3 +33,13 @@ The off-diagonal sum is bounded by $9L^2(6\cdot 2^r/p)^{1/4^r}+24rLpdR$. This is
 One can dispense with choosing a shortest vector. For a fixed line the determinant map on pairs in $[0,\lfloor\sqrt p\rfloor]^2$ has a collision. The resulting difference is nonzero modulo $p$ and remains in the same line after division by the gcd. This gives a primitive column $b$ with $m=|b|_\infty\le\sqrt p$. After completion to determinant $p$, reduce the other column along the coordinate where the maximum is attained. The determinant controls its remaining entry, giving $m|c|_\infty\le2p$. If the selected column is too short, that column alone determines the line to discard.
 
 For two such bases whose rows span the same line modulo $p$, write each row of the second in the first row basis. The two determinants in each coordinate formula are divisible by $p$. When all entries are bounded by $2J\sqrt p$ each integer coefficient is bounded by $8J^2$. The four coefficients determine the entire basis, giving at most $331776 J^8$ possibilities per fixed basis for $J\ge1$. This bound also holds when one of the original rows reduces to zero.
+
+## §2 · A finite partition
+
+For $W\ge1$ and $Z=W^n$, use the first $0\le i\le n$ such that $\sqrt p\le W^i |b|_\infty$. At $J=W^i$ each group contains at most $9W^2p/J^2$ bases. The argument allows a fixed number of ranges independent of $Y$. In all, at most $r+9p/Z^2$ lines are charged before the partition, provided each original row is nonzero modulo $p$.
+
+## §2 · Periods of the integer correction
+
+The lifted column $w$ already exists, so we can recover $z$ from $p w(Bh)=Bw(h)+z Bh$ by primitivity. Congruence of $h$ modulo $d$ determines $z$ modulo $d$ on the retained inputs. The proof cancels $Bh$ with Bézout coefficients. It then identifies $z$ modulo $p$ by projecting onto a nonzero row. For extra inputs of the completed square, an explicit field vector of determinant $D$ suffices whenever $h$ is nonzero modulo $p$. At either pole the product is exactly zero.
+
+More generally, observe the progression with any nonzero integral row $o=o(v)$ satisfying $|v|_\infty\ge T>0$ and $|o\cdot v|\ge T|o|_\infty$. Both coordinates under the appropriate separation condition and the projection $o=v$ are covered. The position error for a basis of size $2J\sqrt p$ is at most $32J^2|D|/T^2$, hence the phase error is at most $64\pi |kD|J^2/T^2$. The dependence on $J$ is retained here.

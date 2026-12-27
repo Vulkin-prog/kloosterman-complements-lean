@@ -6,3 +6,5 @@ public import KloostermanComplements.ProductPole
 public import KloostermanComplements.WeightedKernel
 public import KloostermanComplements.IndexSize
 public import KloostermanComplements.ParallelRows
+public import KloostermanComplements.GroupLines
+public import KloostermanComplements.Observation
