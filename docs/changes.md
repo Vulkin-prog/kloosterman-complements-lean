@@ -90,3 +90,7 @@ The nearest frequency costs the length divided by $p$. At every other frequency 
 ### §3. Heights after factoring out the content
 
 For a row with coefficients $m_i/q_i$ of heights at most $H_1$, take $(m_1q_2,m_2q_1)$ and denominator $q_1q_2$. Multiplying the input by its content $h$ multiplies the two numerators by $h$ and leaves the denominator alone. Hence the new bounds are $hH_1^2$ and $H_1^2$. Independence follows over the field already when $2h^2H_1^4<P_0$. The exact strict interval and the zero value on nonintegers are included in the conversion.
+
+### §3. Cost of a periodic coefficient
+
+For a fixed residue of the second column, the coefficient on the first column can be any function on $(\mathbb Z/d\mathbb Z)^2$ of modulus at most one. The normalized Fourier coefficients have total absolute value at most $d$ by Parseval. All phases they introduce are covered by the same uniform test. Thus its cost is at most $d$, even for composite moduli, compared to $d^2$ for the direct sum over residue pairs of the first column.

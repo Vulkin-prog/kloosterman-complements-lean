@@ -13,3 +13,4 @@ public import KloostermanComplements.PowerRange
 public import KloostermanComplements.ModularInverse
 public import KloostermanComplements.FilterCost
 public import KloostermanComplements.FourWeights
+public import KloostermanComplements.ResidueCost
