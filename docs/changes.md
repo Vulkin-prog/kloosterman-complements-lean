@@ -379,3 +379,24 @@ individual estimate for prime powers in each progression.
 
 These are steps towards Theorem 1.2. The distribution estimate for the
 centred sums and the maximum over real endpoints are separate steps.
+
+### Section 12. Endpoints that depend on the modulus
+
+`FixedPrime.maximal_of_centred` accepts fixed-end estimates at **any**
+exponent $b\le1$ and proves both maximal estimates at every
+$0\le e<b$. It uses the two global estimates of `MainTerms`. The
+centred estimates for $\theta$ and $\psi$ are still inputs at this stage.
+
+For a loss $(\log X)^{-A}$ set $D=(\log X)^{A+2}$ and use the mesh
+$\min(X,jX/D)$ with $0\le j\le\lfloor D\rfloor+1$. The last point
+covers $y=X$ even when $D$ is an integer. Every positive point $t$
+satisfies $t\ge\sqrt X$ and $t^b\ge X^e$ for large $X$. Bracketing $y$
+between consecutive points costs at most $X/(D\varphi(q))$ in addition
+to the sum of the absolute errors at the positive mesh points. This
+majorant is independent of $y$ before summation over $q$.
+
+For $\pi$ the proof first replaces $y$ in the centre of $\theta$ by
+$\theta(y)$. Summation by parts with $1/\log(\max(2,n))$ costs only
+$1/\log 2$ for the whole family of prefixes. The two suprema run over
+real endpoints and are taken inside the modulus sum. Separate elementary
+bounds on compact ranges extend the conclusions to every real $X\ge3$.
