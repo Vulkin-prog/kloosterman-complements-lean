@@ -12,3 +12,4 @@ public import KloostermanComplements.FiniteBound
 public import KloostermanComplements.PowerRange
 public import KloostermanComplements.ModularInverse
 public import KloostermanComplements.FilterCost
+public import KloostermanComplements.FourWeights

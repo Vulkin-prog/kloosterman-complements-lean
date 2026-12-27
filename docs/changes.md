@@ -86,3 +86,7 @@ $$
   3S/p+4(1+2(1+\log p)).
 $$
 The nearest frequency costs the length divided by $p$. At every other frequency the chord estimate and the geometric sum suffice, with no bound on the number of periods in the interval. This avoids partitioning the two-dimensional box into injective rectangles. A linear congruence costs one, while an additional integer cut on a row of absolute value at most $M$ costs at most $1+2(1+\log(2M+1))$.
+
+### §3. Heights after factoring out the content
+
+For a row with coefficients $m_i/q_i$ of heights at most $H_1$, take $(m_1q_2,m_2q_1)$ and denominator $q_1q_2$. Multiplying the input by its content $h$ multiplies the two numerators by $h$ and leaves the denominator alone. Hence the new bounds are $hH_1^2$ and $H_1^2$. Independence follows over the field already when $2h^2H_1^4<P_0$. The exact strict interval and the zero value on nonintegers are included in the conversion.
