@@ -106,3 +106,7 @@ Here $A$ can be any positive real number. Use the harmonic estimate up to $A$ in
 ### §3. Alternative to majorants and minorants
 
 Sample the squared geometric sum at $t/T$ for $0\le t<T$, with normalization $T^{-2}$. Its total mass on this grid is exactly one for every translate. Outside circular distance $\delta$ from a sample point its value is at most $1/(T^2\delta^2)$. For a single grid point the constant Fourier coefficient is $1/T$ and the remaining coefficients have total absolute value at most one. A uniform estimate $B$ for the nonzero frequencies $|k|<T$ thus gives discrepancy at most $B$, including complex weights. These are finite identities and inequalities.
+
+### §3. Sampling the second column
+
+Fix a compatible class and one lift $w_0$. Write $x=(v\cdot w_0)/(d|v|^2)$ and take nodes $n+t/T$ with $n$ integral. The complement for this node is $w_0+d(n-\operatorname{round}(x-t/T))v$. For each $t$ this lists every contributing complement once if $|n|\le K$, $|v|_\infty\ge L$, $|w|_\infty\le R$ on the support and $K\ge 2+2R/(dL)$. Averaging over $t$ with the positive kernel preserves the sum exactly. Only the subsequent replacement in the inequalities introduces an error.

@@ -16,3 +16,4 @@ public import KloostermanComplements.FourWeights
 public import KloostermanComplements.ResidueCost
 public import KloostermanComplements.ConstantMode
 public import KloostermanComplements.GridDiscrepancy
+public import KloostermanComplements.NonzeroMode
