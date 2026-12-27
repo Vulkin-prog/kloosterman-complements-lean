@@ -52,3 +52,4 @@ public import KloostermanComplements.MeanEnergy
 public import KloostermanComplements.SingleAtom
 public import KloostermanComplements.MovingWindow
 public import KloostermanComplements.DoubleCauchy
+public import KloostermanComplements.ThreeSlopes

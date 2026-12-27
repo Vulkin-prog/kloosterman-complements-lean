@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-Checked 10 of 17 numbered results. Theorem 1.1, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1, 6.1 and 8.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 7 results are open. The published article is unchanged.
+Checked 11 of 17 numbered results. Theorems 1.1 and 1.3, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1, 6.1 and 8.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 6 results are open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -272,3 +272,7 @@ The translated tent has real part at least half the captured mass after correcti
 ### §13. Primitive characters and a single vertex
 
 The [quadratic fiber argument](quadratic-fibers.md) gives the bound $\|f\|_{U^3}^8\le\tau(q)\|\widehat f\|_\infty$ for all multiplicative functions on $\mathbb Z/q\mathbb Z$ bounded by one. In the primitive character case this improves the local exponent from $1/336$ to $1/16$ by a single argument for every conductor. A separate mixed cube estimate preserves the full density of the subgroup supporting the function at the origin. Averaging over one period separates the two factors of a weighted character with an explicit error controlled by total variation. The remaining large Mellin frequency and summation steps are open.
+
+### §8. Theorem 1.3
+
+For the close pairs in the fourth moment, apply the arithmetic–geometric mean inequality to the *two* frequencies before summing over the primed row. The two crossed terms have identical sums by symmetry. This gives the full window mass where the first edition uses its square root. With the new packet scales, `Products.three_slopes` saves $X^{-\delta}$ for $23\,176\,696\delta\le\gamma$ and $5\,948\,292\delta\le c$. See the [power table and proof](paired-frequencies.md). In particular `Products.strong_bilinear` covers $0<c\le\gamma/4$ and `Products.theorem_1_3` recovers the published result. The estimate treats every position of the small $U^2$ norm. Both dyadic normalizations, by the cardinalities and by $MN$, are explicit.

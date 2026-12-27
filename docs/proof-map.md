@@ -5,7 +5,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | Which weights can a modular inverse carry? | `th:inverse`, `th:primes`, `th:bil` | 1.1 checked. 1.2 and 1.3 open |
+| 1 | Which weights can a modular inverse carry? | `th:inverse`, `th:primes`, `th:bil` | 1.1 and 1.3 checked. 1.2 open |
 | 2 | Completing an integer column | `prop:complement` | 2.1 checked |
 | 3 | Four forms on a column | `lem:column` | 3.1 checked |
 | 4 | Balanced products and the three squares | `prop:raw` | 4.1 checked |
@@ -81,3 +81,4 @@ An open section may contain checked intermediate results. Its full statement is 
 - §8, average over the two increments. `FullDifference` and `ProductCount` treat the spectral identity and the nonzero product fibers. `ProductMode` and `MeanMass` separate common frequencies from minor packets. `MeanEnergy.energy_average` combines these bounds with the translation estimate.
 - §8, moving frequency window. `AlignedShift` and `WindowLift` convert the captured mass to a shared box correlation. `WindowJensen`, `MeanIndependent` and `MeanShare` take the two averages. `PacketLengths`, `FittingPackets` and `MovingWindow` check all scales and prove `Products.lemma_8_1`. `DoubleCauchy` supplies the weighted fourth moment for the bilinear application.
 - §13. `ShiftMatrix`, `FiberEnergy`, `Parabola`, `ZeroProducts` and `PrimitiveCube` prove the estimate for all conductors. `CubeRestriction` and `SubgroupBound` control a mixed cube. `DivisiblePatch` and `ScalePatch` change the ambient group. `SmoothDrift`, `PeriodicDrift`, `PeriodCube` and `SingleAtom` give the weighted character bound and the factor $1/l$ at one vertex.
+- §8, proof of Theorem 1.3. `ProductCorrelation` and `OverlappingInterval` give the Fourier expansion on the common interval. `TwinFrequencies`, `TwinSum` and `TwinAverage` keep the full moving mass. `FourthMean` returns to the bilinear average. `NormalizeSlopes`, `RotateSlopes` and `ThreeSlopes` prove the quantified conclusion and the stronger form in all three orders.
