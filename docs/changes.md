@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-Checked 14 of 17 numbered results. Theorems 1.1, 1.3 and 11.1, Propositions 2.1, 4.1, 7.1 and 9.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 3 results are open. The published article is unchanged.
+Checked 15 of 17 numbered results. Theorems 1.1, 1.3 and 11.1, Propositions 2.1, 4.1, 7.1 and 9.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2, 5.3 and 11.2 have complete proofs, including stronger variants. Theorem 1.2 and Lemma 14.1 remain open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -342,3 +342,19 @@ for the sum of absolute values over $q$ in Theorem 11.1. Here $M,N,Q$ independen
 The proof also accepts weights of modulus at most $Y^{10^{-22}}$ in [the independent estimate](../KloostermanComplements/IndependentBox.lean). Divisor-bounded inputs satisfy this eventually. The raw estimate uses $\delta=3\eta/2$, so the threshold $492800\delta$ is below $8\cdot10^{-12}$, even after converting the scale from $M$ to $Y$. The two dyads of the product fit in the box of half-width $5\delta$. The slack between $11\delta$ and $15\eta$ covers the finite normalization factors.
 
 [The budget](../KloostermanComplements/TotalCost.lean) uses $Z=Y^{10^{-20}}$. The smooth contribution on one dyad is at most $Y^{2-1/1000}$. Moving the conductor threshold costs at most $Y^{2-1/10000}$ there. The uniformity term, including the projection of the uniform residual, is at most $Y^{2-16\eta}$. Both endpoints and both dyads are included in the final bound.
+
+## §11. Coprime average
+
+[Corollary 11.2](../KloostermanComplements/CentralCorollary.lean) holds on the same independent box as the improved Theorem 11.1. The error is at most $MN/(\log Y)^A$ for sufficiently large $Y$. The proof uses the progression form of Siegel–Walfisz as stated in the paper. It suffices to assume it on one of the three factors at the single precision given below. The factor may vary across instances.
+
+Write $k$ for the power of the divisor majorant and $B$ for the exponent on the extra coprimality parameter. We may take both to be nonnegative integers. Put
+
+$$
+ T(k)=5+2^{4k+2},\qquad
+ \ell=10+2T(k)+T(B),\qquad
+ j=\ell+\lceil A\rceil_++1.
+$$
+
+Here $\lceil A\rceil_+$ is the nonnegative ceiling. One sufficient input exponent, without any effort to minimize it, is $8j+1$ on the factor's own scale. Set $Z=(\log Y)^2$ and $W=Z^j$. The conductor band above $W$ costs at most $MN Z^\ell/W$. Below $W$ use the primitive character with extra coprimality parameter $q$ itself. Cancellation removes the mean, the number of characters is at most $W^2$ and each costs at most $W$ times the progression error. Averaging $\tau(q)^B$ over the whole dyad costs only a fixed logarithmic power. The relative precision $1/W^4$ thus gives the same cost as for the upper band.
+
+The proof reuses [the divisor recurrence](https://github.com/Vulkin-prog/bilinear-sampling-lean/blob/777aaf2d00b02f57bdf23c3f2cc244663a3a67af/BilinearSampling/DivisorMoments.lean) and [the nonprincipal primitive lift](https://github.com/Vulkin-prog/bilinear-sampling-lean/blob/777aaf2d00b02f57bdf23c3f2cc244663a3a67af/BilinearSampling/SmallTwists.lean) from *Sampling* and the principal-character identity from *Numerators*.

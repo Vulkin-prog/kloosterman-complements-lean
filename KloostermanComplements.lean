@@ -75,3 +75,13 @@ public import KloostermanComplements.WideGeometry
 public import KloostermanComplements.WidePreparation
 public import KloostermanComplements.IndependentBox
 public import KloostermanComplements.CentralTheorem
+public import KloostermanComplements.LocalBias
+public import KloostermanComplements.FactorBias
+public import KloostermanComplements.LogMoments
+public import KloostermanComplements.OneBias
+public import KloostermanComplements.LowConductors
+public import KloostermanComplements.RestoreAverage
+public import KloostermanComplements.LogSplit
+public import KloostermanComplements.LocalScale
+public import KloostermanComplements.RelativeBias
+public import KloostermanComplements.CentralCorollary
