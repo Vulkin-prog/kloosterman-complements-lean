@@ -102,3 +102,7 @@ $$
  A d L(2M+1)^{n+8} (3S+4P_0 L(P_0))^2 \|f_1\|_{U^3}+18S^2/A .
 $$
 Here $A$ can be any positive real number. Use the harmonic estimate up to $A$ in the Möbius expansion and count multiples directly above $A$. The latter term therefore has no cost from the periodic coefficient. For a fixed residue of the first column the factor $d$ can also be dropped from the first term by using the two congruences directly.
+
+### §3. Alternative to majorants and minorants
+
+Sample the squared geometric sum at $t/T$ for $0\le t<T$, with normalization $T^{-2}$. Its total mass on this grid is exactly one for every translate. Outside circular distance $\delta$ from a sample point its value is at most $1/(T^2\delta^2)$. For a single grid point the constant Fourier coefficient is $1/T$ and the remaining coefficients have total absolute value at most one. A uniform estimate $B$ for the nonzero frequencies $|k|<T$ thus gives discrepancy at most $B$, including complex weights. These are finite identities and inequalities.
