@@ -250,3 +250,9 @@ Here the subscript specifies the denominator cap in the paper's definition of th
 ### §8. Minor packets
 
 In the two Cauchy steps, it suffices to check each invariance separately on the support of the initial function. Once the first square has been taken, a nonzero product certifies that both rows are in that support. This gives a direct check of wraparound on the cylinder. For a packet of radius $r$ in $q\xi/p$ use the contractive filter of §7. A nonzero inner product of two differences requires a common Fourier mode. Its two possible centres differ by at most $8r$ modulo one. Under the hypotheses of `Products.minor_total`, including $Z=B^4$, $M'\ge Z^{85}$ and exclusion of approximations to accuracy $Z^{41}/(M'N)$, the sum of the packet masses is at most $6600M'/B$.
+
+### §8. Count common frequencies before summing over divisors
+
+Write $Q$ for the denominator cap in §7 and $Z=B^4$ for the packet scale. For a regular difference with denominator $w$ in row $m$, the two nearest integers determine the same rational distance since $12QS<N$. Bézout's identity gives a valid denominator $\gcd(w,m)$.
+
+For fixed $\alpha$ in the row, first put all exceptional partners $\beta$ into a single set. Take the union over positive integers $k\le QZ^{37}$ of the arcs $\|k\beta/p\|_{\mathbb T}\le 2Z^{41}Q/(MN)$. It has at most $6CQ^2 Z^{78}$ grid points for primes $QZ^{37}<p\le CMN$. This uses the sharper window in Corollary 5.3 and $4S\le Z$. Sum over the admissible **differences** at fixed $\alpha$ by the injection $\xi\mapsto\alpha-\xi$. Now the common set costs its Fourier mass only once, without the divisor factor in the published proof. Only the minor packets incur a sum over denominators, and their total over all rows costs at most $6600M(1+\log Q)/B$.

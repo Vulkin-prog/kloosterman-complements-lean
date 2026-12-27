@@ -46,3 +46,4 @@ public import KloostermanComplements.FrameCount
 public import KloostermanComplements.DyadicVolume
 public import KloostermanComplements.DyadicScales
 public import KloostermanComplements.PacketBound
+public import KloostermanComplements.PairMass
