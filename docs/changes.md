@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-The original finite identities, determinant lifts, phase independence, complete rectangular average and nonparallel integer sum in §2 are checked. The 17 numbered estimates remain open. The published article is unchanged.
+The lift and phase identities, complete rectangular average, nonparallel integer estimate and index-$p$ geometry in §2 are checked. The 17 numbered estimates remain open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -27,3 +27,9 @@ The finite result applies to any set of integer points inside $[-L,L]^2$ contain
 For two independent residue rows $u,v$ and two families of $r$ linear weights with integer coefficients of absolute value at most $R$, assume that the rows in each family reduce to nonzero multiples of one of the two directions. An integer step perpendicular to its row and divisible by $d$ can induce any prescribed displacement in the other coordinate over the field. Its size in each coordinate is at most $pdR$. The proof chooses the residue of the required scalar directly, so the complete averages use the desired uniform coordinates from the start. All weight functions and the extra factor modulo $d$ have modulus at most one, and $p$ does not divide $d$.
 
 The off-diagonal sum is bounded by $9L^2(6\cdot 2^r/p)^{1/4^r}+24rLpdR$. This is a finite inequality. In the application the rows and directions still have to be produced by the two integer bases.
+
+## §2 · Short columns and parallel pairs
+
+One can dispense with choosing a shortest vector. For a fixed line the determinant map on pairs in $[0,\lfloor\sqrt p\rfloor]^2$ has a collision. The resulting difference is nonzero modulo $p$ and remains in the same line after division by the gcd. This gives a primitive column $b$ with $m=|b|_\infty\le\sqrt p$. After completion to determinant $p$, reduce the other column along the coordinate where the maximum is attained. The determinant controls its remaining entry, giving $m|c|_\infty\le2p$. If the selected column is too short, that column alone determines the line to discard.
+
+For two such bases whose rows span the same line modulo $p$, write each row of the second in the first row basis. The two determinants in each coordinate formula are divisible by $p$. When all entries are bounded by $2J\sqrt p$ each integer coefficient is bounded by $8J^2$. The four coefficients determine the entire basis, giving at most $331776 J^8$ possibilities per fixed basis for $J\ge1$. This bound also holds when one of the original rows reduces to zero.

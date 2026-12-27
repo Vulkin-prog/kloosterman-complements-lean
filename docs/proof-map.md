@@ -26,7 +26,9 @@ An open section may contain checked intermediate results. Its full statement is 
 - [Lift](../KloostermanComplements/Lift.lean) proves `Complements.lifts`, an exact parametrization for any compatible residue vector and primitive column.
 - [Position](../KloostermanComplements/Position.lean) proves `Complements.phase_independent`, `Complements.projection_independent` and `Complements.inverse_coordinate`. The sign of the latter comes from determinant $-1$.
 
-The 20 initial identities and the lift and phase assertions of §2 are checked. The 17 numbered estimates remain open.
 - [RectangleCS](../KloostermanComplements/RectangleCS.lean), [Strands](../KloostermanComplements/Strands.lean) and [TwoAxes](../KloostermanComplements/TwoAxes.lean) express the full Cauchy–Schwarz moment as an average of one-variable uniformity moments.
 - [ProductPole](../KloostermanComplements/ProductPole.lean) proves `Complements.Rectangles.balanced_cancellation` for every positive number of steps along each axis and every primitive additive character on a finite field.
 - [WeightedKernel](../KloostermanComplements/WeightedKernel.lean) proves `Complements.Plane.interlaced_sum`, including arbitrary periodic coefficients and the cost of the boundary. [IntegerSquare](../KloostermanComplements/IntegerSquare.lean) and [Transfer](../KloostermanComplements/Transfer.lean) state the geometric comparison.
+- [LineCount](../KloostermanComplements/LineCount.lean) and [ShortDirection](../KloostermanComplements/ShortDirection.lean) bound the size of one line and construct a short primitive vector.
+- [ColumnReduction](../KloostermanComplements/ColumnReduction.lean), [IndexBasis](../KloostermanComplements/IndexBasis.lean), [IndexPrimitive](../KloostermanComplements/IndexPrimitive.lean) and [IndexSize](../KloostermanComplements/IndexSize.lean) give an oriented basis, the precise inverse image and the primitivity equivalence.
+- [ParallelRows](../KloostermanComplements/ParallelRows.lean) proves `Complements.Plane.Frame.parallel_count` by recovering both rows from four bounded integers.

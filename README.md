@@ -6,7 +6,7 @@ PDF SHA-256 · `2836d674cb6aa0b7163d06e31dd1a78a2842995e682736e6acc0690441a27fa0
 
 ## Formalization in progress
 
-The original finite identities, determinant lifts, phase independence, complete rectangular average and nonparallel integer sum in §2 are checked. The 17 numbered estimates remain open. No Palomar submission has been made for this work.
+The lift and phase identities, complete rectangular average, nonparallel integer estimate and index-$p$ geometry in §2 are checked. The 17 numbered estimates remain open. No Palomar submission has been made for this work.
 
 The main estimates concern arbitrary bounded weights on integral linear forms, a bilinear average of three finite-field translates, and the level $1/2+10^{-17}$ for primes in **one fixed nonzero residue class**. In the last estimate the maximum is over the endpoint. The modulus may be any positive integer coprime to that class within the indicated range.
 
