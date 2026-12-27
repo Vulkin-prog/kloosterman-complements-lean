@@ -44,3 +44,4 @@ public import KloostermanComplements.BoxReplace
 public import KloostermanComplements.TetrahedronCS
 public import KloostermanComplements.FrameCount
 public import KloostermanComplements.DyadicVolume
+public import KloostermanComplements.DyadicScales

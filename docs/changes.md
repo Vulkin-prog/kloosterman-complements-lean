@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-Checked 4 of 17 numbered results. Theorem 1.1, Propositions 2.1 and 4.1 and Lemma 3.1 have complete proofs, including stronger variants. The other 13 results are open. The published article is unchanged.
+Checked 9 of 17 numbered results. Theorem 1.1, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1 and 6.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 8 results are open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -234,3 +234,15 @@ It suffices to Fourier transform in the horizontal variable. Each mode contribut
 ### §7. Counting completions
 
 Order the first tetrahedron as $000,100,010,001$ and the second as $111,011,101,110$. Write $c(A)=A_0-A_1-A_2-A_3$. The exact relation is $c(A)=c(B)$. Up to sign the three frequencies of the steps are $A_j+B_j+c(B)$ for $1\le j\le3$. The same formulas hold with $A$ and $B$ interchanged. Fix the three denominators $q_j$, without choosing the numerators. Once $B$ is fixed there are at most $144q_j C S$ possibilities for $A_j$ when $p\le CMN$, $C,S\ge1$ and the arc radii satisfy the hypotheses of `Spectrum.Faces`. Group the candidates by the nearest integer to the dilated phase, then use the row window on differences to sharpen the arc to radius $8S/(MN)$. The exact charge already fixes $A_0$. This saves a factor $S$ in the Cauchy bound for the graph. The three denominators are retained, and the projected square sum still tests existence of a completion.
+
+### §7. Testing one opposite face
+
+For each denominator of the first step, take the three independent row measures of masses $|\widehat U_m(\xi)|^2$ at the phases $q_1\xi/p$. The opposite face and the window at $x+y-a$ imply the fourth test with error $4Mr_1+4q_1S/N$. A successful approximation of the last phase has error at most $Z^{47}/M^2$. Multiplication by its row height makes the error at most $1/2$. Lifting the row window now costs exactly $4qS/(MN)$ with the new denominator. Corollary 5.2 bounds the excluded part. The four row probabilities cost at most $1/(|H|T^3)$ each, since three starting indices and the base determine the three terminal indices.
+
+### §7. Proposition 7.1
+
+Take $p/(MN)$ between $1/C$ and $C$, $1\le S\le D$, $D\ge\max(C,10^{10})$, and $D^{1568}\le M\le N$. With the lengths in the paper the estimate holds uniformly in the slope, even for composite $p$. One can take $12\le j\le32$ integral and use the detection scale $Z=D^j/2048$. The two terms in the bound, up to a single explicit constant depending only on $C$, are
+$$
+D^{-1}+D^{14}S^3\left(D^{-j}+\mathcal E_{D^{1+37j}}(U)\right)^{1/2}.
+$$
+Here the subscript specifies the denominator cap in the paper's definition of the energy. The choice $j=32$ retains the published cap and saves a factor $S$ in the second term. Lean also verifies the continuous tradeoff in `Spectrum.optimized`, the original $S^4$ bound in `Spectrum.proposition_7_1`, and the lengths including rounding in `Spectrum.at_paper_scales`.
