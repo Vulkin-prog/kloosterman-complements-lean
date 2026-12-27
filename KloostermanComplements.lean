@@ -8,3 +8,4 @@ public import KloostermanComplements.IndexSize
 public import KloostermanComplements.ParallelRows
 public import KloostermanComplements.GroupLines
 public import KloostermanComplements.Observation
+public import KloostermanComplements.FiniteBound

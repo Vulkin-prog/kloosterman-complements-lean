@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-The lift and phase identities, complete rectangular average, nonparallel integer estimate, partition of lines and two-period correction in §2 are checked. The 17 numbered estimates remain open. The published article is unchanged.
+The explicit finite inequality in §2 is checked, including the error after summing each class. Choosing the parameters and the 17 numbered estimates remain open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -43,3 +43,13 @@ For $W\ge1$ and $Z=W^n$, use the first $0\le i\le n$ such that $\sqrt p\le W^i |
 The lifted column $w$ already exists, so we can recover $z$ from $p w(Bh)=Bw(h)+z Bh$ by primitivity. Congruence of $h$ modulo $d$ determines $z$ modulo $d$ on the retained inputs. The proof cancels $Bh$ with Bézout coefficients. It then identifies $z$ modulo $p$ by projecting onto a nonzero row. For extra inputs of the completed square, an explicit field vector of determinant $D$ suffices whenever $h$ is nonzero modulo $p$. At either pole the product is exactly zero.
 
 More generally, observe the progression with any nonzero integral row $o=o(v)$ satisfying $|v|_\infty\ge T>0$ and $|o\cdot v|\ge T|o|_\infty$. Both coordinates under the appropriate separation condition and the projection $o=v$ are covered. The position error for a basis of size $2J\sqrt p$ is at most $32J^2|D|/T^2$, hence the phase error is at most $64\pi |kD|J^2/T^2$. The dependence on $J$ is retained here.
+
+## §2 · Sum the phase errors inside each group
+
+A line contains at most $36S^2/p$ points of the original box of radius $S\ge p$. Multiplying this by $9W^2p/J^2$ lines and the error $64\pi |kD|J^2/T^2$ per point cancels both $p$ and $J^2$. The loss in each group is at most $20736\pi |kD|W^2 S^2/T^2$. Keeping this estimate avoids charging the largest value of $J$ at every input.
+
+The parallel and nonparallel contributions per group are at most $248832 W J^5 S^2/\sqrt p$ and $432 W^2 S^2 V$, respectively. For coefficient bound $U$ one may take any nonnegative $V$ satisfying
+$$
+  V^2 \ge 9(6\cdot 2^r/p)^{1/4^r}+24rdUp^2/S .
+$$
+The second summand retains the full translation cost. These estimates are combined in `Data.envelope` with the excluded lines.
