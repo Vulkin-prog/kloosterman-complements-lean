@@ -57,3 +57,4 @@ public import KloostermanComplements.WindowPowers
 public import KloostermanComplements.PeriodBill
 public import KloostermanComplements.HighModel
 public import KloostermanComplements.FromMellin
+public import KloostermanComplements.MellinSlot

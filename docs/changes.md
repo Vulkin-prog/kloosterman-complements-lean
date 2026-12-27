@@ -292,3 +292,9 @@ The full saving becomes $Z^{-1/128}$, compared with $Z^{-1/75264}$ in the first 
 ### §10. Reassembly
 
 [`Model.raw_transfer`](../KloostermanComplements/FromMellin.lean) removes the two insertion hypotheses in the preliminary calculation. It requires the coefficient formula with its mass bound and the Fourier estimate from §9. These are explicit inputs. Both $8\cdot10^{-12}$ and the original $3\cdot10^{-12}$ are retained. The bound covers cyclic intervals with the explicit loss $1+2(1+\log p)$.
+
+### §9. Exact conductor decomposition
+
+[`Model.induced_gauss`](../KloostermanComplements/InducedTrace.lean) treats an arbitrary output frequency, including zero. The translation by $d$ in the sum of length $ld$ kills the terms with $l\nmid n$. The other terms consist of $l$ full periods. The proof uses the character inverse in the Gauss sum so that the resulting primitive character occurs directly on $n/l$.
+
+[`Model.smooth_model`](../KloostermanComplements/MellinSlot.lean) works with any finite collection of inputs, with repetition. It needs continuity of $W_0$ and takes the numerical mass bound as an explicit input to the coefficient structure. For each fixed $(l,\chi)$ we keep the finite set of contributing quotients $r$ separate. Summing absolute values before collecting those terms only increases the required mass bound. The support constraint is exactly $ld\le rd\le R$. The estimates for the mass and the Fourier error remain to be proved.
