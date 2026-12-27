@@ -9,3 +9,5 @@ public import KloostermanComplements.ParallelRows
 public import KloostermanComplements.GroupLines
 public import KloostermanComplements.Observation
 public import KloostermanComplements.FiniteBound
+public import KloostermanComplements.PowerRange
+public import KloostermanComplements.ModularInverse

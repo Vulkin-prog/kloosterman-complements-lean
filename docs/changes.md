@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-The explicit finite inequality in §2 is checked, including the error after summing each class. Choosing the parameters and the 17 numbered estimates remain open. The published article is unchanged.
+Checked 2 of 17 numbered results. Theorem 1.1 and Proposition 2.1, including their stronger variants below, have complete proofs. The other 15 results are open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -53,3 +53,26 @@ $$
   V^2 \ge 9(6\cdot 2^r/p)^{1/4^r}+24rdUp^2/S .
 $$
 The second summand retains the full translation cost. These estimates are combined in `Data.envelope` with the excluded lines.
+
+## §2 and Theorem 1.1 · Choice of powers
+
+Put $R=4^{-r}$. Write $d\le Y^b$, $H=Y^h$, $|kD|\le Y^{2-\kappa}$ and seek a bound by a constant times $Y^{2-\sigma}$. The theorem `power_range` permits $0\le b,h\le1/12$ and any $\sigma>0$ satisfying
+$$
+  \kappa>\sigma+4h,\qquad
+  2(2+R)(2h+\sigma)< R(11/12+h-b).
+$$
+Choose $a=(11/12+h-b)/(2+R)$. Repeated use of Bertrand's postulate yields a prime $Y^a<p\le64Y^a$ avoiding $kD$ for large $Y$. Indeed $|kD|<(Y^a)^6$, and each obstructed step divides the remaining integer by the obstructing prime. The proof covers $1\le Y<4096$ by the size of the box.
+
+Take $W=Y^w$ with $w=(h+\sigma/2)/n$ for a sufficiently large fixed integer $n$. The loss from the discarded short columns is absorbed at equality. The nonparallel pairs require $2w+2h+\sigma\le aR/2$, and the translation cost requires $b+1/12+2a+aR\le1+h$. The first inequality implies the parallel estimate since $R\le1/4$. The summed phase error requires $2w+4h+\sigma\le\kappa$. No logarithm or limiting constant depends on $Y$.
+
+In Proposition 2.1 take $b=1/12$ and $h=\sigma/16$. This gives
+$$
+  \sigma<\frac{40}{216\cdot4^r+105},\qquad \kappa>5\sigma/4 .
+$$
+For instance, take $\sigma=4R/25$ and $\kappa=41R/200$. The lifted position may be chosen locally, including prescriptions specified only on the support. The compatible extensions off the support use a single choice per residue class.
+
+Theorem 1.1 takes $h=b=0$, $D=-1$, and the first coordinate in the box of radius $2Y$. Then
+$$
+  \sigma<\frac{11}{24(2\cdot4^r+1)},\qquad \kappa>\sigma .
+$$
+The choice $\sigma=R/5$, $\kappa=13R/64$ improves both exponents of the published theorem ($R/7$, $5R/14$). The original exponents are also checked directly. Neither limiting endpoint is asserted.

@@ -5,8 +5,8 @@ An open section may contain checked intermediate results. Its full statement is 
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | Which weights can a modular inverse carry? | `th:inverse`, `th:primes`, `th:bil` | Open |
-| 2 | Completing an integer column | `prop:complement` | Open |
+| 1 | Which weights can a modular inverse carry? | `th:inverse`, `th:primes`, `th:bil` | 1.1 checked. 1.2 and 1.3 open |
+| 2 | Completing an integer column | `prop:complement` | 2.1 checked |
 | 3 | Four forms on a column | `lem:column` | Open |
 | 4 | Balanced products and the three squares | `prop:raw` | Open |
 | 5 | A rational approximation test on three rows | `lem:incidence`, `cor:triple`, `cor:para` | Open |
@@ -35,3 +35,6 @@ An open section may contain checked intermediate results. Its full statement is 
 - [Families](../KloostermanComplements/Families.lean) and [GroupLines](../KloostermanComplements/GroupLines.lean) partition the primitive points and charge all excluded lines.
 - [Prescribed](../KloostermanComplements/Prescribed.lean), [PrimeCorrection](../KloostermanComplements/PrimeCorrection.lean), [PhaseSplit](../KloostermanComplements/PhaseSplit.lean) and [Observation](../KloostermanComplements/Observation.lean) handle both congruences, including the case $d=1$, and the real error. Main steps are `offset_prime`, `offset_congr`, `twist_pair` and `phase_loss` in `Complements.Plane.Frame`.
 - [FiniteBound](../KloostermanComplements/FiniteBound.lean) gives `Complements.Plane.Data.finite_complement` for an arbitrary admissible prime and number of groups. It uses [ExtendedWeight](../KloostermanComplements/ExtendedWeight.lean) to sum the error over each group and [PairedSignals](../KloostermanComplements/PairedSignals.lean) for the nonparallel pairs.
+- [AvoidPrime](../KloostermanComplements/AvoidPrime.lean) and [PowerRange](../KloostermanComplements/PowerRange.lean) choose the prime and give the full range of parameters with an explicit uniform estimate for $Y\ge 1$.
+- [ColumnBound](../KloostermanComplements/ColumnBound.lean) proves `Complements.Plane.proposition_2_1`, `proposition_2_1_stronger` and `proposition_2_1_range`. The factor 2 allowed on the original radius is harmless, and the separation hypothesis still uses $Y/H$. The two coordinate observations and the orthogonal projection can be chosen separately at each input. `full_rule` and `extend_rule` in [LocalRule](../KloostermanComplements/LocalRule.lean) supply the lifts.
+- [ModularInverse](../KloostermanComplements/ModularInverse.lean) proves `Complements.Plane.theorem_1_1`, `theorem_1_1_stronger` and `theorem_1_1_range`. The domain equality `mem_pairs` fixes the strict lower endpoint and the weak upper endpoint. `inverse_valid` gives a concrete representative using the first Bézout coefficient of $(n,q)$.
