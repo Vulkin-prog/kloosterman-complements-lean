@@ -114,3 +114,7 @@ Fix a compatible class and one lift $w_0$. Write $x=(v\cdot w_0)/(d|v|^2)$ and t
 ### §3. Joint boundary count without a divisor estimate
 
 A face with second normal $b=0$ cannot move. Otherwise, among first columns in the square of radius $S$, the condition $|b\cdot v|\le P$ allows at most $9SP$ columns by retaining one coordinate and the integral value $b\cdot v$. For each other column two grid labels meeting the same strip of half-width $W$ differ by at most $2TW/(dP)$. Thus for $L\ge 2TW/(dP)$, with $S,P,K,L\ge1$, the total number of column and grid pairs in the strip is at most $27SPKT+27S^2L$. This counts projected pairs directly. It avoids a separate arithmetic estimate for matrices meeting a fixed hyperplane.
+
+### §3. Summing the main term over second residues
+
+Take the constant mode before applying the triangle inequality over the second residue. Its region is the same for every such residue. At a primitive first column at most $d$ second residues are compatible, because the exact lifts differ by an integral multiple of the first column. Normalize their sum by $d$ and extend the new function by zero to residues which have no primitive lift. Its modulus is at most one. This costs $d$ in front of the constant-mode estimate, while the error terms can be added over all $d^2$ residues.
