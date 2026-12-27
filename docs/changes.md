@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-Checked 11 of 17 numbered results. Theorems 1.1 and 1.3, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1, 6.1 and 8.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 6 results are open. The published article is unchanged.
+Checked 12 of 17 numbered results. Theorems 1.1 and 1.3, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 5 results are open. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -271,7 +271,7 @@ The translated tent has real part at least half the captured mass after correcti
 
 ### §13. Primitive characters and a single vertex
 
-The [quadratic fiber argument](quadratic-fibers.md) gives the bound $\|f\|_{U^3}^8\le\tau(q)\|\widehat f\|_\infty$ for all multiplicative functions on $\mathbb Z/q\mathbb Z$ bounded by one. In the primitive character case this improves the local exponent from $1/336$ to $1/16$ by a single argument for every conductor. A separate mixed cube estimate preserves the full density of the subgroup supporting the function at the origin. Averaging over one period separates the two factors of a weighted character with an explicit error controlled by total variation. The remaining large Mellin frequency and summation steps are open.
+The [quadratic fiber argument](quadratic-fibers.md) gives the bound $\|f\|_{U^3}^8\le\tau(q)\|\widehat f\|_\infty$ for all multiplicative functions on $\mathbb Z/q\mathbb Z$ bounded by one. In the primitive character case this improves the local exponent from $1/336$ to $1/16$ by a single argument for every conductor. A separate mixed cube estimate preserves the full density of the subgroup supporting the function at the origin. Averaging over one period separates the two factors of a weighted character with an explicit error controlled by total variation. The remaining steps are given in [the proof of Lemma 13.1](large-mellin.md).
 
 ### §8. Theorem 1.3
 
@@ -284,3 +284,7 @@ The proof of the bound for the convolution uses the three slopes of §8. The pro
 ### §10. Periodic envelope
 
 For the small-parameter term the square sum of the common envelope costs $Z^3 X^{o(1)}$ in the range of the paper. The estimate in §10 costs $Z^6 X^{o(1)}$. This uses the Gauss bound before multiplying the two characters and a square-sum estimate for the translated kernels, retaining one power of the variation in the final bound. The precise hypotheses include an absolute mass bound for each divisor. See [the finite statement and proof](periodic-envelope.md). The construction of the model from the original convolution is a separate step.
+
+### §13. Large conductors or large Mellin frequencies
+
+The full saving becomes $Z^{-1/128}$, compared with $Z^{-1/75264}$ in the first edition. Expand only the vertex at the origin. A change of ambient modulus preserves the factor $1/l$ and gives a multiple of the conductor on the subgroup. This avoids a common period for eight characters and the large common divisor case. The real estimate uses monotone finite differences on the actual cyclic group. The resulting bound for the eighth power costs $(1+\log m)^2/|t|$ and an endpoint term for the two zero increments. See [the full statement and proof](large-mellin.md).

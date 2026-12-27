@@ -6,7 +6,7 @@ PDF SHA-256 · `2836d674cb6aa0b7163d06e31dd1a78a2842995e682736e6acc0690441a27fa0
 
 ## Formalization in progress
 
-Checked 11 of 17 numbered results. Theorems 1.1 and 1.3, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1, 6.1 and 8.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 6 results are open. No Palomar submission has been made for this work.
+Checked 12 of 17 numbered results. Theorems 1.1 and 1.3, Propositions 2.1, 4.1 and 7.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2 and 5.3 have complete proofs, including stronger variants. The other 5 results are open. No Palomar submission has been made for this work.
 
 The main estimates concern arbitrary bounded weights on integral linear forms, a bilinear average of three finite-field translates, and the level $1/2+10^{-17}$ for primes in **one fixed nonzero residue class**. In the last estimate the maximum is over the endpoint. The modulus may be any positive integer coprime to that class within the indicated range.
 
@@ -22,7 +22,7 @@ In Proposition 7.1 the factor $S^4$ decreases to $S^3$. For any integer $12\le j
 
 In Theorem 1.3 the [argument with paired frequencies](docs/paired-frequencies.md) allows $0<c\le\gamma/4$ and saves $X^{-c/5\,948\,292}$. The first edition assumes $0<c\le\gamma/8$ and saves $X^{-c/16\,000\,000}$.
 
-For §13 the [quadratic fiber argument](docs/quadratic-fibers.md) gives $\|\chi\|_{U^3}\le \tau(q)^{1/8}q^{-1/16}$ for primitive Dirichlet characters of any conductor $q$. The full large-parameter estimate remains open.
+For §13 the [quadratic fiber argument](docs/quadratic-fibers.md) gives $\|\chi\|_{U^3}\le \tau(q)^{1/8}q^{-1/16}$ for primitive Dirichlet characters of any conductor $q$. The [full estimate in Lemma 13.1](docs/large-mellin.md) holds with exponent $1/128$ in place of $1/75264$ for any measurable restriction of the parameters as in the paper.
 
 See the [proof map](docs/proof-map.md) and the [record of changes and limitations](docs/changes.md).
 

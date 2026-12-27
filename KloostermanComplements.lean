@@ -55,3 +55,4 @@ public import KloostermanComplements.DoubleCauchy
 public import KloostermanComplements.ThreeSlopes
 public import KloostermanComplements.WindowPowers
 public import KloostermanComplements.PeriodBill
+public import KloostermanComplements.HighModel

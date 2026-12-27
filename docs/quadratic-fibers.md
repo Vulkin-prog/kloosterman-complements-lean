@@ -1,6 +1,6 @@
 # Quadratic fibers and a subgroup estimate for §13
 
-The local and subgroup estimates below are proved in Lean 4.37.1. Lemma 13.1 as a whole remains open.
+The local and subgroup estimates below are proved in Lean 4.37.1. The [proof of Lemma 13.1](large-mellin.md) combines them with the estimate for the real phase.
 
 ## A single estimate for all conductors
 
@@ -47,7 +47,7 @@ $$
  +8d\,\mathbb E_x |V(x+1)-V(x)|.
 $$
 
-At fixed $h,k$ average the square correlation over one period of the character. Freezing the four other factors costs at most four times the length of the period times the mean variation. Passing to squared moduli costs another factor two. See [PeriodCube](../KloostermanComplements/PeriodCube.lean) and [SingleAtom](../KloostermanComplements/SingleAtom.lean). The remaining steps include the oscillatory estimate at large Mellin frequency and integration of the mixture.
+At fixed $h,k$ average the square correlation over one period of the character. Freezing the four other factors costs at most four times the length of the period times the mean variation. Passing to squared moduli costs another factor two. See [PeriodCube](../KloostermanComplements/PeriodCube.lean) and [SingleAtom](../KloostermanComplements/SingleAtom.lean). The [real phase and integration steps](large-mellin.md) use the same normalized moments.
 
 ## Checks
 
