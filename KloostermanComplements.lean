@@ -54,3 +54,4 @@ public import KloostermanComplements.MovingWindow
 public import KloostermanComplements.DoubleCauchy
 public import KloostermanComplements.ThreeSlopes
 public import KloostermanComplements.WindowPowers
+public import KloostermanComplements.PeriodBill

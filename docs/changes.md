@@ -280,3 +280,7 @@ For the close pairs in the fourth moment, apply the arithmetic–geometric mean 
 ### §10. Two insertions in the cubic moment
 
 The proof of the bound for the convolution uses the three slopes of §8. The proof for the model retains both powers of the unknown norm. Write $x=\|F\|_{U^3}$ and $u=\|F\|_{U^2}$. The insertion of the low part costs at most $\mathcal M^{1/4}u x^6$ and that of the high part costs at most $\|G\|_{U^3}x^7$. Absorption leaves the full saving of the high part in the bound for $x$. See [the calculation and the numerical choices](insertions.md). With the three estimates on the model as hypotheses, the verified composition permits $8\cdot10^{-12}$ in place of $3\cdot10^{-12}$. The proof of Proposition 9.1 still requires the model estimates.
+
+### §10. Periodic envelope
+
+For the small-parameter term the square sum of the common envelope costs $Z^3 X^{o(1)}$ in the range of the paper. The estimate in §10 costs $Z^6 X^{o(1)}$. This uses the Gauss bound before multiplying the two characters and a square-sum estimate for the translated kernels, retaining one power of the variation in the final bound. The precise hypotheses include an absolute mass bound for each divisor. See [the finite statement and proof](periodic-envelope.md). The construction of the model from the original convolution is a separate step.
