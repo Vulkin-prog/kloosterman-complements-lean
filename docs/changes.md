@@ -188,3 +188,13 @@ $$
 \|qu\|_{\mathbb T}\le 24Dw/M.
 $$
 This saves a factor of $D$ in the error. Integer translation gives the same estimate on an interval of length $4M$ with integral centre.
+
+### §5. Quadratic recurrence
+
+For $D\ge1$ assume $M\ge10^7D^4$, $0\le w\le10^{-18}D^{-7}$ and at least $M/D$ hits in the dyadic interval. The simultaneous bound is
+$$
+1\le q\le10^{16}D^7,\quad
+\|q\lambda\|_{\mathbb T}\le 10^{16}D^7 w/M^2,\quad
+\|q\mu\|_{\mathbb T}\le 10^{16}D^7 w/M.
+$$
+The denominator exponent is unchanged. The two error exponents fall from 13 and 14 to 7, and the hypotheses on the length and width weaken. After selecting common differences of density at least $1/(4D^2)$ and one common multiplier, the leading coefficient costs $D^6$. A final application of the linear bound costs just one more factor of $D$.

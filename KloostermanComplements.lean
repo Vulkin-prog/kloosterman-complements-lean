@@ -32,3 +32,4 @@ public import KloostermanComplements.FromThree
 public import KloostermanComplements.Periodic
 public import KloostermanComplements.BalancedProducts
 public import KloostermanComplements.LinearReturn
+public import KloostermanComplements.QuadraticReturn
