@@ -42,3 +42,4 @@ public import KloostermanComplements.ThreeShifts
 public import KloostermanComplements.TentOperator
 public import KloostermanComplements.BoxReplace
 public import KloostermanComplements.TetrahedronCS
+public import KloostermanComplements.FrameCount
