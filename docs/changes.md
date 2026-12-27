@@ -94,3 +94,11 @@ For a row with coefficients $m_i/q_i$ of heights at most $H_1$, take $(m_1q_2,m_
 ### §3. Cost of a periodic coefficient
 
 For a fixed residue of the second column, the coefficient on the first column can be any function on $(\mathbb Z/d\mathbb Z)^2$ of modulus at most one. The normalized Fourier coefficients have total absolute value at most $d$ by Parseval. All phases they introduce are covered by the same uniform test. Thus its cost is at most $d$, even for composite moduli, compared to $d^2$ for the direct sum over residue pairs of the first column.
+
+### §3. The finite constant term
+
+In a square of radius $S\ge1$ with $n$ cuts, suppose the region excludes zero. With $L(m)=3+2\log m$, $R$ a common upper bound for the sizes of the cleared rows and denominators, and $M$ an integer bounding $4RS$ and the sizes of the linear observations on their respective domains, the bound is
+$$
+ A d L(2M+1)^{n+8} (3S+4P_0 L(P_0))^2 \|f_1\|_{U^3}+18S^2/A .
+$$
+Here $A$ can be any positive real number. Use the harmonic estimate up to $A$ in the Möbius expansion and count multiples directly above $A$. The latter term therefore has no cost from the periodic coefficient. For a fixed residue of the first column the factor $d$ can also be dropped from the first term by using the two congruences directly.
