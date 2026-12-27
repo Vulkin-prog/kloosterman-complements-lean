@@ -324,3 +324,9 @@ Indeed, if all differences of distinct indices in this cell have absolute value 
 ## §11. A common estimate for the projection
 
 [Weight the square of each projected mode by its reduced denominator](projected-phases.md). This gives both the Fourier estimate for the small projection and the boundary error for a rational phase. The zero mode cancels exactly by support of the Gauss transform. The new error on the other modes saves a square root of the modulus, weaker than the boundary estimate in the paper. We retain the stronger exponent $1/100$ for the remaining sum of reciprocal phases.
+
+## §11. Transferring the estimates
+
+For a fixed input $y$, bound the change in the output coordinate by the sum of the [two adjacent mesh majorants](../KloostermanComplements/TransverseDecay.lean). On any subset of the central band the variation is bounded by $40BCT/M$, including the factor $1/y$ in the model. [A common dual sequence](../KloostermanComplements/DualDiscrepancy.lean) preserves the order of the absolute values over the moduli. Thus partial summation needs a bound on common intervals only.
+
+For $1\le D$, $0<W\le D$ and $DW\le\min(M,N)$, the [change of conductor cutoff](../KloostermanComplements/BandSquare.lean) costs at most $2Z^7AMN/W$, assuming squared masses at most $AM,AN$. Here $Z$ is a logarithmic allowance as in [Numerators](https://github.com/Vulkin-prog/kloosterman-numerators-lean/blob/10eb0438cc093ea16e70c6c03ead90046f72bcfa/FreeNumerator/FactorSums.lean). This is the range used here. The proof uses the induced-character large sieve there.
