@@ -44,6 +44,26 @@ https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade6
 KloostermanComplements/BoxClass.lean
 The reductions over invertible residues adapt the argument of
 Goldbach Proofs contributors, Apache-2.0, in TauTriples.lean.
-https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/9477d40ea322195b6f33fc5c2c8621e7e97704b9/Conjectures/Goldbach/FriedlanderIwaniec1985Tau3Ap58over115/TauTriples.lean
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/9477d40ea322195b6f33fc5c2c8621e7e97704b9/lean/Conjectures/Goldbach/FriedlanderIwaniec1985Tau3Ap58over115/TauTriples.lean
 The comparison now handles a signed residue, a possibly noninvertible
 multiplier and a general triple of intervals.
+
+The 578 modules under Conjectures adapt portions of Goldbach Proofs.
+Goldbach Proofs contributors, Apache License 2.0.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/9477d40ea322195b6f33fc5c2c8621e7e97704b9/lean
+The mapping to the 570 original source files is in docs/ports.tsv.
+Original notices and attributions are retained in the source files.
+Changes include the Lean 4.37.1 API port, module boundaries, proof
+decompositions, wider parameter ranges and the treatment of rough intervals.
+The credit lines in the source files also identify the antecedents of
+the imported estimates.
+
+Further adaptations to AffineHopfGroup, PicardVessiotRing,
+PicardVessiotGalois and PicardVessiot in the Deligne bound use the work of
+the PaperLib contributors at Google DeepMind, Apache License 2.0.
+https://github.com/google-deepmind/formal-papers/tree/a83cc06f548cf3e81555fba2de928e8d66fbe8e5/PaperLib/NumberTheory/LanglandsTrace/DeligneBound
+
+The global von Mangoldt bounds and the proof of the required Dirichlet
+nonvanishing statement use the pinned EHWindows and PrimeVariance projects.
+Their source notices give the original attributions. See docs/ports.md and
+lake-manifest.json for the dependency graph.

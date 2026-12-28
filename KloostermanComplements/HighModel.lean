@@ -6,7 +6,7 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 
-/-! # Lemma 13.1 on the paper scales, with a larger admissible exponent -/
+/-! # Lemma A.1 on the paper scales, with a larger admissible exponent -/
 
 namespace Complements
 open Finset Real

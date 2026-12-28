@@ -1,4 +1,4 @@
-// Finite checks for the real and arithmetic parts of Lemma 13.1.
+// Finite checks for the real and arithmetic parts of Lemma A.1.
 // Run with node scripts/check-mellin.mjs
 
 function checkMellin() {

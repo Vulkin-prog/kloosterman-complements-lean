@@ -1,6 +1,6 @@
 # Large conductors and large Mellin frequencies
 
-In [Lemma 13.1](https://doi.org/10.5281/zenodo.25686544) the saving is $Z^{-1/75264}$. For the same range, the following argument gives $Z^{-1/128}$. It also gives an estimate with exponent $1/16$ when the large part is inserted at one vertex of a mixed cube.
+In [Lemma A.1](https://doi.org/10.5281/zenodo.25686544) the saving is $Z^{-1/75264}$. For the same range, the following argument gives $Z^{-1/128}$. It also gives an estimate with exponent $1/16$ when the large part is inserted at one vertex of a mixed cube.
 
 ## Statement and scope
 
@@ -19,7 +19,7 @@ $$
  \|G\|_{U^3(\mathbb Z/p\mathbb Z)}\le X^\varepsilon Z^{-1/128}
 $$
 
-holds, together with the original bound. This includes conductor one and also works for composite $p$. As in the statement in §13, the mass estimate is a hypothesis. Constructing the coefficients from the convolution is part of §9.
+holds, together with the original bound. This includes conductor one and also works for composite $p$. As in the statement in Appendix A, the mass estimate is a hypothesis. Constructing the coefficients from the convolution is part of §9.
 
 ## Expand one vertex
 

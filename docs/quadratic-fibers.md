@@ -1,6 +1,6 @@
-# Quadratic fibers and a subgroup estimate for §13
+# Quadratic fibers and a subgroup estimate for Appendix A
 
-The local and subgroup estimates below are proved in Lean 4.37.1. The [proof of Lemma 13.1](large-mellin.md) combines them with the estimate for the real phase.
+The local and subgroup estimates below are proved in Lean 4.37.1. The [proof of Lemma A.1](large-mellin.md) combines them with the estimate for the real phase.
 
 ## A single estimate for all conductors
 
@@ -35,7 +35,7 @@ $$
 
 Write the origin as $\phi(x)$ and translate each increment $h_i$ by an independent $\phi(k_i)$. At fixed $h$ the resulting average over $x,k$ is a mixed cube on $H$. Its origin function is the restriction of $F_0$, so Gowers–Cauchy–Schwarz gives the bound.
 
-For an atom supported on multiples of $l$, change the ambient group to order $lm$ with $lm$ between the original period and twice that period. The supported cube sum is unchanged on an interval shorter than half either period. The normalized change costs at most $16$ in order three. Apply the subgroup estimate to $x\mapsto lx$ to obtain $1/l$ before taking any roots. Only one vertex has to be expanded into atoms. This avoids summing over divisors on the other seven vertices.
+For an atom supported on multiples of $l$ with conductor $d$, put $m=d\lfloor p/(ld)\rfloor$. Then $p/2\le lm\le p$ in the range of [the application](large-mellin.md). The supported cube sum is unchanged on an interval shorter than half either period. In order three the normalized moment on the original group is $(lm/p)^4$ times the moment on the new group. This factor is at most one. Apply the subgroup estimate to $x\mapsto lx$ to obtain $1/l$ before taking any roots. Only one vertex has to be expanded into atoms. This avoids summing over divisors on the other seven vertices.
 
 ## One period of smoothing
 

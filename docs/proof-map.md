@@ -1,11 +1,11 @@
 # Proof map for complements
 
 The table follows the section order and source labels of [the published article](https://doi.org/10.5281/zenodo.25686544).
-The table distinguishes results in this revision from the additional local checks awaiting integration.
+The 17 numbered results and the two supporting sections are included in this library.
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | Which weights can a modular inverse carry? | `th:inverse`, `th:primes`, `th:bil` | 1.1 and 1.3 checked. 1.2 checked locally |
+| 1 | Which weights can a modular inverse carry? | `th:inverse`, `th:primes`, `th:bil` | 1.1, 1.2 and 1.3 checked, including the larger prime level |
 | 2 | Completing an integer column | `prop:complement` | 2.1 checked |
 | 3 | Four forms on a column | `lem:column` | 3.1 checked |
 | 4 | Balanced products and the three squares | `prop:raw` | 4.1 checked |
@@ -16,9 +16,9 @@ The table distinguishes results in this revision from the additional local check
 | 9 | A model for a convolution | `prop:model` | 9.1 checked, including all intervals |
 | 10 | Two insertions in a cube of order three | Supporting argument | Checked, including transfer to the actual model |
 | 11 | The same complement in the periodic model | `th:central`, `cor:sw` | 11.1 and 11.2 checked, including the independent scale ranges |
-| 12 | From central products to primes | Supporting argument | Full combination checked locally |
-| 13 | Large conductors or large Mellin frequencies | `lem:high` | 13.1 checked, including all measurable restrictions |
-| 14 | The estimates with at most three intervals | `lem:intervals` | 14.1 checked locally |
+| 12 | From central products to primes | Supporting argument | Central products, prime decomposition and maximal estimate checked |
+| A | Large conductors or large Mellin frequencies | `lem:high` | A.1 checked, including all measurable restrictions |
+| B | The estimates with at most three intervals | `lem:intervals` | B.1 checked for arbitrary relative lengths |
 
 ## Checked ingredients
 
@@ -80,11 +80,11 @@ The table distinguishes results in this revision from the additional local check
 - §8, horizontal differences. `ShortAverage` and `SievedMean` provide a positive majorant and finite large sieve. `ArcSieve` gives the loss `3072*C*S`. `WindowDifference` checks the support and averages the regular part.
 - §8, average over the two increments. `FullDifference` and `ProductCount` treat the spectral identity and the nonzero product fibers. `ProductMode` and `MeanMass` separate common frequencies from minor packets. `MeanEnergy.energy_average` combines these bounds with the translation estimate.
 - §8, moving frequency window. `AlignedShift` and `WindowLift` convert the captured mass to a shared box correlation. `WindowJensen`, `MeanIndependent` and `MeanShare` take the two averages. `PacketLengths`, `FittingPackets` and `MovingWindow` check all scales and prove `Products.lemma_8_1`. `DoubleCauchy` supplies the weighted fourth moment for the bilinear application.
-- §13. `ShiftMatrix`, `FiberEnergy`, `Parabola`, `ZeroProducts` and `PrimitiveCube` prove the estimate for all conductors. `CubeRestriction` and `SubgroupBound` control a mixed cube. `DivisiblePatch` and `ScalePatch` change the ambient group. `SmoothDrift`, `PeriodicDrift`, `PeriodCube` and `SingleAtom` give the weighted character bound and the factor $1/l$ at one vertex.
+- Appendix A. `ShiftMatrix`, `FiberEnergy`, `Parabola`, `ZeroProducts` and `PrimitiveCube` prove the estimate for all conductors. `CubeRestriction` and `SubgroupBound` control a mixed cube. `DivisiblePatch` and `ScalePatch` change the ambient group. `SmoothDrift`, `PeriodicDrift`, `PeriodCube` and `SingleAtom` give the weighted character bound and the factor $1/l$ at one vertex.
 - §8, proof of Theorem 1.3. `ProductCorrelation` and `OverlappingInterval` give the Fourier expansion on the common interval. `TwinFrequencies`, `TwinSum` and `TwinAverage` keep the full moving mass. `FourthMean` returns to the bilinear average. `NormalizeSlopes`, `RotateSlopes` and `ThreeSlopes` prove the quantified conclusion and the stronger form in all three orders.
 - §10, `Insertion.eventual_window` and `Insertion.model_window` combine the bilinear and two model terms. `Insertion.absorption` keeps the sixth and seventh powers of the unknown norm. See [the full hypotheses](insertions.md).
 - §10, `Peaks.covers_sum` and `Peaks.envelope_bill` give [the cubic cost](periodic-envelope.md). `Peaks.atom_primitive` checks the Gauss-sum input, including conductor one.
-- §13. `Mellin.smooth_high` treats the original character expansion with a fixed compactly supported cutoff. `Mellin.lemma_thirteen_eventual` gives the normalized version. `Mellin.insert_large` controls one insertion with exponent $1/16$. See [the exponent calculation](large-mellin.md).
+- Appendix A. `Mellin.smooth_high` treats the original character expansion with a fixed compactly supported cutoff. `Mellin.lemma_thirteen_eventual` gives the normalized version. `Mellin.insert_large` controls one insertion with exponent $1/16$. See [the exponent calculation](large-mellin.md).
 - §10. `Model.raw_transfer` takes a Mellin expansion with the mass bound and a Fourier approximation. The conclusion includes pointwise control, the two cubic exponents, and restriction to every cyclic interval, with the factor $1+2(1+\log p)$. `Model.convolution_le` uses the ordinary integer product and a divisor count.
 - §9, character formula. `Model.induced_gauss` and `Model.ramanujan_conductor` allow shared factors and conductor one. `Model.resolve_kernel` and `Model.kernel_slots` sum over a disjoint family. `Model.slot_integral` and `Model.smooth_model` identify the expansion with the same additive kernel for each input weight.
 - §9, [mass bound](hybrid-mass.md). `Model.hybrid_exact` averages the logarithmic grid from *Variance*. `Model.partition_slabs` and `Model.factor_restricted` decompose divisibility. `Model.mass_bound` retains all factors. `Model.standard_formula`, `Model.standard_maximum` and `Model.reduce_to_fourier` use the actual additive model at the paper's scales.
@@ -98,5 +98,12 @@ The table distinguishes results in this revision from the additional local check
 - §11, Corollary 11.2. `Central.scale_ratio` converts each input length separately. `Central.Wide.recover` combines the two conductor bands and the power saving. `Central.corollary_11_2_stronger` gives the relative form and `Central.corollary_11_2` gives the published conclusion.
 - §12. `Amplification.frame_power` specializes §4 at the integer exponents used in the prime decomposition. `FixedPrime.unitTheta_lower` bounds the discarded primes by the divisor sum of the von Mangoldt function. `FixedPrime.FixedEnd.continuous` replaces the reduced-class mean with the continuous main term, given the two global estimates in `FixedPrime.MainTerms`.
 - §12, endpoints. `FixedPrime.mesh_error` bounds each endpoint by an expression independent of it. `FixedPrime.FixedEnd.uniform` handles the total cost, `FixedPrime.prefix_abel` removes the logarithmic weights and `FixedPrime.maximal_of_centred` gives both conclusions for real $X\ge3$ from the fixed-end estimates and the ordinary main terms.
-- §14. `RoughBox.disc_bound` centres the class comparison. `RoughBox.Bound.six` applies six divisor sums. `RoughBox.Comparison.model_cost` and `model_log` give power and logarithmic bounds under the two-class comparison.
-- §14. `RoughBox.Mass.lifted` bounds the mean absolute value of a divisor lift. `RoughBox.gap_lift` and `RoughBox.gap_volume` propagate the approximation error to all triples of the box.
+- Appendix B. `RoughBox.disc_bound` centres the class comparison. `RoughBox.Bound.six` applies six divisor sums. `RoughBox.Comparison.model_cost` and `model_log` give power and logarithmic bounds under the two-class comparison.
+- Appendix B. `RoughBox.Mass.lifted` bounds the mean absolute value of a divisor lift. `RoughBox.gap_lift` and `RoughBox.gap_volume` propagate the approximation error to all triples of the box.
+
+- §12, [central products](../KloostermanComplements/PrimeSignal.lean). `FixedPrime.signal_proved` is the estimate of §4 on the integer scales of the decomposition. `central_proved` gives the central input. `prime_input` supplies all interval estimates and `main_terms` supplies the ordinary global bounds.
+- Theorem 1.2. [PrimeFixed](../KloostermanComplements/PrimeFixed.lean) applies the decomposition to the weighted prime and prime-power counts. [PrimeConclusion](../KloostermanComplements/PrimeConclusion.lean) gives `theorem_1_2`, `theorem_1_2_thirteen` and `theorem_1_2_stronger` for the two maximal estimates. See the [level calculation](prime-level.md).
+- Appendix B, [unweighted comparison](../KloostermanComplements/BoxComparison.lean). `RoughBox.comparison_proved` applies the uniform two-class estimate. `middle_bound` includes the divisor approximation and `full_cost` combines the short-factor and Buchstab estimates.
+- Lemma B.1. [BoxSifted](../KloostermanComplements/BoxSifted.lean) passes from dyads to the actual intervals. [BoxConclusion](../KloostermanComplements/BoxConclusion.lean) gives `lemma_B_1` and `lemma_B_1_stronger`. The latter includes any subfamily of the dyadic moduli through $Q=x^{0.500001}$.
+
+[Credits and changes to imported proofs](ports.md) · [File-level inventory](ports.tsv)

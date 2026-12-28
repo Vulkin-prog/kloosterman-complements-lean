@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-All 17 numbered results have passed a local Lean 4.37.1 check. This revision contains 15 of them. Theorem 1.2 and Lemma 14.1 are undergoing a combined rebuild with their external inputs before integration. The published article is unchanged.
+All 17 numbered results are proved in Lean 4.37.1. The proof library includes the analytic inputs for §12 and Appendix B. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -269,9 +269,9 @@ For a fixed nonzero multiplier the nonzero fibers of the map $(i,j)\mapsto \ell 
 
 The translated tent has real part at least half the captured mass after correction by the phase of its center. The powers in the next two Cauchy estimates give the exponent $256$ in the moving-window inequality. With $D=S^{512}$ choose $Z=S^{15366}$ for the independent increments, $Q=S^{569054}$ and $B=S^{15368}$. The finite estimate assumes $S\ge\max(10^{10},10C)$, $M\ge S^{5794174}$ and $\|g\|_{U^2}\le S^{-1487073}$. Its conclusion is uniform over all real centers, one for each increment. See `Products.lemma_8_1`.
 
-### §13. Primitive characters and a single vertex
+### Appendix A. Primitive characters and a single vertex
 
-The [quadratic fiber argument](quadratic-fibers.md) gives the bound $\|f\|_{U^3}^8\le\tau(q)\|\widehat f\|_\infty$ for all multiplicative functions on $\mathbb Z/q\mathbb Z$ bounded by one. In the primitive character case this improves the local exponent from $1/336$ to $1/16$ by a single argument for every conductor. A separate mixed cube estimate preserves the full density of the subgroup supporting the function at the origin. Averaging over one period separates the two factors of a weighted character with an explicit error controlled by total variation. The remaining steps are given in [the proof of Lemma 13.1](large-mellin.md).
+The [quadratic fiber argument](quadratic-fibers.md) gives the bound $\|f\|_{U^3}^8\le\tau(q)\|\widehat f\|_\infty$ for all multiplicative functions on $\mathbb Z/q\mathbb Z$ bounded by one. In the primitive character case this improves the local exponent from $1/336$ to $1/16$ by a single argument for every conductor. A separate mixed cube estimate preserves the full density of the subgroup supporting the function at the origin. Averaging over one period separates the two factors of a weighted character with an explicit error controlled by total variation. The remaining steps are given in [the proof of Lemma A.1](large-mellin.md).
 
 ### §8. Theorem 1.3
 
@@ -285,7 +285,7 @@ The proof of the bound for the convolution uses the three slopes of §8. The pro
 
 For the small-parameter term the square sum of the common envelope costs $Z^3 X^{o(1)}$ in the range of the paper. The estimate in §10 costs $Z^6 X^{o(1)}$. This uses the Gauss bound before multiplying the two characters and a square-sum estimate for the translated kernels, retaining one power of the variation in the final bound. The precise hypotheses include an absolute mass bound for each divisor. See [the finite statement and proof](periodic-envelope.md). The construction of the model from the original convolution is a separate step.
 
-### §13. Large conductors or large Mellin frequencies
+### Appendix A. Large conductors or large Mellin frequencies
 
 The full saving becomes $Z^{-1/128}$, compared with $Z^{-1/75264}$ in the first edition. Expand only the vertex at the origin. A change of ambient modulus preserves the factor $1/l$ and gives a multiple of the conductor on the subgroup. This avoids a common period for eight characters and the large common divisor case. The real estimate uses monotone finite differences on the actual cyclic group. The resulting bound for the eighth power costs $(1+\log m)^2/|t|$ and an endpoint term for the two zero increments. See [the full statement and proof](large-mellin.md).
 
@@ -377,8 +377,8 @@ in `FixedPrime.MainTerms` and the estimate
 $\sum_{q\le X}1/\varphi(q)\le(1+\log X)^2$. It does not require an
 individual estimate for prime powers in each progression.
 
-These are steps towards Theorem 1.2. The distribution estimate for the
-centred sums and the maximum over real endpoints are separate steps.
+The proof separates the distribution of the centred sums from
+the choice of endpoints for individual moduli.
 
 ### Section 12. Endpoints that depend on the modulus
 
@@ -401,7 +401,9 @@ $1/\log 2$ for the whole family of prefixes. The two suprema run over
 real endpoints and are taken inside the modulus sum. Separate elementary
 bounds on compact ranges extend the conclusions to every real $X\ge3$.
 
-## §14. Short divisor sums on rectangular products
+**Endpoint correction to Theorem 1.2.** For $\pi$ there are only finitely many values on $[2,X]$, so the supremum is a maximum. For $\psi$ the analogue uses a supremum. Take $q=1$ and $X=3$. On $2\le y<3$ the absolute error is $y-\log 2$, whereas at $3$ it is $3-\log 6$. Its supremum $3-\log 2$ is never attained. This distinction leaves the estimate unchanged. The proof bounds all the endpoints for each modulus by a single quantity before taking the supremum.
+
+## Appendix B. Short divisor sums on rectangular products
 
 The first reduction uses a uniform comparison of two reduced residue
 classes on three intervals. The precise input, `RoughBox.Comparison`,
@@ -426,7 +428,7 @@ There is no lower bound for a side length. This calculation accounts
 for the six truncated sums. The changes of sifting limit and their
 errors are separate steps.
 
-## Section 14 · Errors in divisor expansions
+## Appendix B · Errors in divisor expansions
 
 For $Y\le x$ a divisor lift with coefficients bounded by one
 multiplies the bound for the mean absolute value on every initial
@@ -437,3 +439,24 @@ at most $(1+\log x)^{-E-5}$, the error after the outer lift, multiplied
 by either of the other two weights on the two remaining sides,
 costs at most $16x/(1+\log x)^E$ in total absolute mass. This is
 a bound on triples before the summation over moduli.
+
+## Section 12 · Closing the proof of Theorem 1.2
+
+[PrimeConclusion](../KloostermanComplements/PrimeConclusion.lean) supplies the fixed-end estimates and the main terms used above. Both maximal bounds now hold for $0\le e<1/2+(2877/22)\cdot10^{-18}$. There is an explicit statement for $e=1/2+13\cdot10^{-17}$. The higher level follows from the wider balanced sum in §4 and a fresh estimate of the two product lengths. See the [complete calculation](prime-level.md).
+
+The route to primes in Lean applies the §4 estimate directly to the central products of primes. The proof of the general three-factor result in §11 is independent of this application. The remaining analytic steps use a port of the prime decomposition and a proved nonvanishing statement. The [source map](ports.md) describes where each input comes from. These inputs are part of the proof of the final result.
+
+## Appendix B · Removing the side-length restriction
+
+[Lemma B.1](../KloostermanComplements/BoxConclusion.lean) allows either an interval of integers above one with all prime factors exceeding $x^{4/25}$ or a singleton $\{1\}$ in a missing coordinate. Only the supported products need to lie in $(x,2x]$. There is no upper bound $x^{0.41}$ on the three sides. The estimate holds for every subfamily of the coprime moduli in $(Q,2Q]$ for
+
+$$
+\frac{\sqrt{x}}{2(\log x)^B}\le Q\le x^{1/2+10^{-6}}.
+$$
+
+This upper bound is specific to the interval estimate. The prime theorem uses the smaller range just described.
+
+1. Empty support has zero discrepancy. Otherwise, keeping two coordinates fixed shows that the largest element of each side is strictly less than twice the smallest. [BoxHull](../KloostermanComplements/BoxHull.lean) recovers a dyadic description from the extremal elements of the support. A nontrivial side has scale at least $x^{4/25}$.
+2. If a live side has scale at most $x^{33/200}$, all its supported integers are prime for large $x$. Indeed $2x^{33/200}<x^{8/25}$. Fold the other two sides into a divisor-bounded weight on two neighbouring dyads and apply the estimate for a short factor. [BoxShort](../KloostermanComplements/BoxShort.lean) implements the reduction.
+3. Otherwise [BoxBuchstab](../KloostermanComplements/BoxBuchstab.lean) expands the sifting limit of each live side. The three changes are made one at a time. [BoxIncrement](../KloostermanComplements/BoxIncrement.lean) controls the increments. [BoxModel](../KloostermanComplements/BoxModel.lean) bounds the remaining model, including the error of the divisor approximation after summing over moduli.
+4. The comparison used in the model follows from the [uniform unweighted estimate](../KloostermanComplements/BoxComparison.lean) for two reduced classes. [BoxJoin](../KloostermanComplements/BoxJoin.lean) combines the alternatives. [BoxSifted](../KloostermanComplements/BoxSifted.lean) and [BoxConclusion](../KloostermanComplements/BoxConclusion.lean) transport the result back to the intervals and supply the analytic inputs.

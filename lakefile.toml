@@ -15,3 +15,8 @@ rev = "777aaf2d00b02f57bdf23c3f2cc244663a3a67af"
 [[lean_lib]]
 name = "KloostermanComplements"
 leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Conjectures"
+globs = ["Conjectures.+"]
+leanOptions = { maxHeartbeats = 2400000 }

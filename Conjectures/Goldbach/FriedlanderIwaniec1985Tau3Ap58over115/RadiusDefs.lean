@@ -1,0 +1,49 @@
+module
+
+/- SPDX-License-Identifier: Apache-2.0
+   Adapted for this Lean 4.37.1 project by OpenAI Codex.
+   Source: Goldbach Proofs contributors, CGandGameEngineLearner/goldbach-proofs at
+   9477d40ea322195b6f33fc5c2c8621e7e97704b9 (original module path).
+   The upstream notices and attributions are retained. -/
+public import Conjectures.Goldbach.Deligne1977HyperKloostermanKl3PrimeBound.DifferentialIrred
+
+@[expose] public section
+
+
+/-!
+The derivative and reduction maps in this file are those of the community module
+`Deligne1977HyperKloostermanKl3PrimeBound.DifferentialIrred`, based on Google
+DeepMind formal-papers, Apache-2.0.
+https://github.com/google-deepmind/formal-papers/blob/7308d778fb017668cbed66cd6ebb2cd693f6d181/PaperLib/NumberTheory/LanglandsTrace/DeligneBound/DifferentialIrred.lean
+-/
+
+noncomputable section
+
+namespace Dwork.Birch
+
+open scoped BigOperators Matrix Polynomial
+
+/-- There is no nonzero proper subspace stable under the disk connection. -/
+def NoStable {p n : ℕ} [Fact p.Prime] {r : PosReal}
+    (G : Matrix (Fin n) (Fin n) (TateDisk p r)) : Prop :=
+  let K := FractionRing (TateDisk p r)
+  ∀ W : Submodule K (Fin n → K), W ≠ ⊥ → W ≠ ⊤ →
+    (∀ v ∈ W, (fun i => fractionRingDeriv (tateDiskDeriv p r) (v i) +
+      (G.map (algebraMap (TateDisk p r) K) *ᵥ v) i) ∈ W) → False
+
+/-- The two residue endomorphisms have no common proper nonzero invariant space. -/
+def NoCommonStable {n : ℕ} {K : Type*} [Field K]
+    (A B : Matrix (Fin n) (Fin n) K) : Prop :=
+  ∀ W : Submodule K (Fin n → K), W ≠ ⊥ → W ≠ ⊤ →
+    (∀ w ∈ W, A *ᵥ w ∈ W) → (∀ w ∈ W, B *ᵥ w ∈ W) → False
+
+/-- Entrywise integral matrix with specified reduction at this Gauss radius. -/
+def DiskRed {p n : ℕ} [Fact p.Prime] {r : PosReal}
+    (α : ℂ_[p]) (hα : ‖α‖ * r.1 = 1)
+    (H : Matrix (Fin n) (Fin n) (TateDisk p r))
+    (A : Matrix (Fin n) (Fin n) (FractionRing (Polynomial (PadicResField p)))) : Prop :=
+  ∀ i j, ∃ h : H i j ∈ tateUnitBall p r,
+    algebraMap (Polynomial (PadicResField p)) (FractionRing (Polynomial (PadicResField p)))
+      (redPoly α hα ⟨H i j, h⟩) = A i j
+
+end Dwork.Birch

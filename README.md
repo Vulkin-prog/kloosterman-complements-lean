@@ -4,9 +4,13 @@
 
 PDF SHA-256 · `2836d674cb6aa0b7163d06e31dd1a78a2842995e682736e6acc0690441a27fa0`
 
-## Formalization in progress
+## Lean 4.37.1
 
-All 17 numbered results have passed a local Lean 4.37.1 check. This revision contains 15 of them. Theorem 1.2 and Lemma 14.1 are undergoing a combined rebuild with their external inputs before integration. No Palomar submission has been made for this work.
+All 17 numbered results are proved in Lean 4.37.1. The proof library includes the analytic inputs for §12 and Appendix B.
+
+[Theorem 1.2](KloostermanComplements/PrimeConclusion.lean) gives both maximal estimates at level $1/2+13\cdot10^{-17}$ for a fixed nonzero signed class. More generally, [the calculation of the level](docs/prime-level.md) gives every nonnegative exponent strictly below $1/2+(2877/22)\cdot10^{-18}$. The proof uses the Dirichlet nonvanishing result supplied by the [pinned Lean sources](docs/ports.md).
+
+[Lemma B.1](KloostermanComplements/BoxConclusion.lean) holds without the restriction $x^{0.41}$ on the side lengths and up to $Q=x^{0.500001}$ for any subfamily of the dyadic moduli. This larger level concerns the rough intervals only.
 
 [The coefficient bound in §9](docs/hybrid-mass.md) and the uniform pointwise estimate now hold, including separate restrictions of each height integral. [The finite Fourier estimate](docs/discrete-fourier.md) holds at every real frequency. [Proposition 9.1](KloostermanComplements/ConvolutionApproximation.lean) also holds after restriction to an arbitrary interval, with no logarithmic loss at the published cubic exponent.
 
@@ -28,7 +32,7 @@ In Proposition 7.1 the factor $S^4$ decreases to $S^3$. For any integer $12\le j
 
 In Theorem 1.3 the [argument with paired frequencies](docs/paired-frequencies.md) allows $0<c\le\gamma/4$ and saves $X^{-c/5\,948\,292}$. The first edition assumes $0<c\le\gamma/8$ and saves $X^{-c/16\,000\,000}$.
 
-For §13 the [quadratic fiber argument](docs/quadratic-fibers.md) gives $\|\chi\|_{U^3}\le \tau(q)^{1/8}q^{-1/16}$ for primitive Dirichlet characters of any conductor $q$. The [full estimate in Lemma 13.1](docs/large-mellin.md) holds with exponent $1/128$ in place of $1/75264$ for any measurable restriction of the parameters as in the paper.
+For Appendix A the [quadratic fiber argument](docs/quadratic-fibers.md) gives $\|\chi\|_{U^3}\le \tau(q)^{1/8}q^{-1/16}$ for primitive Dirichlet characters of any conductor $q$. The [full estimate in Lemma A.1](docs/large-mellin.md) holds with exponent $1/128$ in place of $1/75264$ for any measurable restriction of the parameters as in the paper.
 
 See the [proof map](docs/proof-map.md) and the [record of changes and limitations](docs/changes.md).
 
@@ -39,6 +43,8 @@ Use Lean 4.37.1 and the Mathlib revision recorded in [lake-manifest.json](lake-m
 ```sh
 lake exe cache get
 lake build
+node scripts/check-prime-scale.mjs
+node scripts/check-ports.mjs
 ```
 
 Brice Pouly. Prepared with substantial assistance from OpenAI Codex (GPT-6). New Lean code is licensed under Apache-2.0. See [NOTICE](NOTICE) for the adapted material and dependency credits.
