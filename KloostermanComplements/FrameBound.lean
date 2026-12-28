@@ -20,10 +20,10 @@ open Filter Plane Sampling.Cubes
 
 /-- The parameter used to pass from a square-root scale to the smaller
 scale in the proof for primes. All exponents on the right are integers. -/
-def frameDegree : ℕ := 6000000000000000000
+def frameDegree : ℕ := 5000000000000000000
 
 def frameRange (r M : ℝ) : Prop :=
-  r^(frameDegree-200) ≤ M ∧ M ≤ r^(frameDegree+200)
+  r^(frameDegree-1420) ≤ M ∧ M ≤ r^(frameDegree+1420)
 
 def frameDelta : ℝ := 284 / (frameDegree : ℝ)
 

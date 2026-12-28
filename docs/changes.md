@@ -10,7 +10,7 @@ Let $v$ be primitive. A Bézout relation gives a column $u$ with determinant one
 
 Both positions in the paper arise from $l(w)/l(v)$ for a linear functional $l$ with integral coefficients and $l(v)\ne0$. Taking $l$ to be a coordinate or the dot product with $v$ gives the two cases. This unifies the well-definedness argument. It does not extend the claimed exponential sum estimate to arbitrary positions.
 
-Checked 15 of 17 numbered results. Theorems 1.1, 1.3 and 11.1, Propositions 2.1, 4.1, 7.1 and 9.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2, 5.3 and 11.2 have complete proofs, including stronger variants. Theorem 1.2 and Lemma 14.1 remain open. The published article is unchanged.
+All 17 numbered results have passed a local Lean 4.37.1 check. This revision contains 15 of them. Theorem 1.2 and Lemma 14.1 are undergoing a combined rebuild with their external inputs before integration. The published article is unchanged.
 
 ## §2 · Separating the two axes
 
@@ -361,11 +361,11 @@ The proof reuses [the divisor recurrence](https://github.com/Vulkin-prog/bilinea
 
 ### Section 12. Amplification on the prime scales and the centre of each sum
 
-For the auxiliary scale $r$ write $Y=r^k$ with $k=6\cdot 10^{18}$. The
-local §4 bound applies with $\delta=284/k$. On $r^{k-200}\le M,N,Q\le
-r^{k+200}$, it gives a bound of $r^{2k-3124}$ for $0<|a|\le r$ if the
+For the auxiliary scale $r$ write $Y=r^k$ with $k=5\cdot 10^{18}$. The
+local §4 bound applies with $\delta=284/k$. On $r^{k-1420}\le M,N,Q\le
+r^{k+1420}$, it gives a bound of $r^{2k-3124}$ for $0<|a|\le r$ if the
 Gowers norm of the first factor is at most $Y^{-140000000/k}$. Indeed
-$492800\cdot284=139955200$ and $11\cdot284=3124$. The proof uses the
+$492800\cdot284=139955200$ and $11\cdot284=3124$. The new half-width uses the full allowance $5\cdot284=1420$. The proof uses the
 actual congruence sum of §4 and the same model on a prime cyclic group.
 
 The reduced-class means of $\theta$ and $\psi$ lie between

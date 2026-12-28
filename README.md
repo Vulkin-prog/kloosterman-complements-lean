@@ -6,7 +6,7 @@ PDF SHA-256 · `2836d674cb6aa0b7163d06e31dd1a78a2842995e682736e6acc0690441a27fa0
 
 ## Formalization in progress
 
-Checked 15 of 17 numbered results. Theorems 1.1, 1.3 and 11.1, Propositions 2.1, 4.1, 7.1 and 9.1, Lemmas 3.1, 5.1, 6.1, 8.1 and 13.1 and Corollaries 5.2, 5.3 and 11.2 have complete proofs, including stronger variants. Theorem 1.2 and Lemma 14.1 remain open. No Palomar submission has been made for this work.
+All 17 numbered results have passed a local Lean 4.37.1 check. This revision contains 15 of them. Theorem 1.2 and Lemma 14.1 are undergoing a combined rebuild with their external inputs before integration. No Palomar submission has been made for this work.
 
 [The coefficient bound in §9](docs/hybrid-mass.md) and the uniform pointwise estimate now hold, including separate restrictions of each height integral. [The finite Fourier estimate](docs/discrete-fourier.md) holds at every real frequency. [Proposition 9.1](KloostermanComplements/ConvolutionApproximation.lean) also holds after restriction to an arbitrary interval, with no logarithmic loss at the published cubic exponent.
 
@@ -16,7 +16,7 @@ Checked 15 of 17 numbered results. Theorems 1.1, 1.3 and 11.1, Propositions 2.1,
 
 The main estimates concern arbitrary bounded weights on integral linear forms, a bilinear average of three finite-field translates, and the level $1/2+10^{-17}$ for primes in **one fixed nonzero residue class**. In the last estimate the maximum is over the endpoint. The modulus may be any positive integer coprime to that class within the indicated range.
 
-For $R=4^{-r}$ the power saving in Theorem 1.1 increases from $R/7$ to $R/5$, while the range of $|k|$ increases to $Y^{2-13R/64}$. This works for arbitrary convex restrictions and any choice of the inverse. The argument for Proposition 2.1 retains both residue conditions and gives a saving $4R/25$ with $|kD|\le Y^{2-41R/200}$. These are results about the sums on columns. The claimed level of distribution of the primes is still open in this repository.
+For $R=4^{-r}$ the power saving in Theorem 1.1 increases from $R/7$ to $R/5$, while the range of $|k|$ increases to $Y^{2-13R/64}$. This works for arbitrary convex restrictions and any choice of the inverse. The argument for Proposition 2.1 retains both residue conditions and gives a saving $4R/25$ with $|kD|\le Y^{2-41R/200}$. These are results about the sums on columns. The [power estimate](KloostermanComplements/FrameBound.lean) used for primes holds with all three scales within a factor $r^{1420}$ of $Y=r^{5\cdot 10^{18}}$.
 
 For four rational forms in Lemma 3.1, the saving increases from $c/16$ to $7c/32$ up to an arbitrarily small loss in the exponent. The published exponent $c/16$ also holds without that loss for each fixed $c>0$.
 

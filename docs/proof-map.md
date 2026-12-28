@@ -1,11 +1,11 @@
 # Proof map for complements
 
 The table follows the section order and source labels of [the published article](https://doi.org/10.5281/zenodo.25686544).
-An open section may contain checked intermediate results. Its full statement is still pending.
+The table distinguishes results in this revision from the additional local checks awaiting integration.
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | Which weights can a modular inverse carry? | `th:inverse`, `th:primes`, `th:bil` | 1.1 and 1.3 checked. 1.2 open |
+| 1 | Which weights can a modular inverse carry? | `th:inverse`, `th:primes`, `th:bil` | 1.1 and 1.3 checked. 1.2 checked locally |
 | 2 | Completing an integer column | `prop:complement` | 2.1 checked |
 | 3 | Four forms on a column | `lem:column` | 3.1 checked |
 | 4 | Balanced products and the three squares | `prop:raw` | 4.1 checked |
@@ -15,10 +15,10 @@ An open section may contain checked intermediate results. Its full statement is 
 | 8 | Three slopes at a product spacing | `lem:spread` | 8.1 checked |
 | 9 | A model for a convolution | `prop:model` | 9.1 checked, including all intervals |
 | 10 | Two insertions in a cube of order three | Supporting argument | Checked, including transfer to the actual model |
-| 11 | The same complement in the periodic model | `th:central`, `cor:sw` | Rational twist checked. Both results open |
-| 12 | From central products to primes | Supporting argument | Open |
+| 11 | The same complement in the periodic model | `th:central`, `cor:sw` | 11.1 and 11.2 checked, including the independent scale ranges |
+| 12 | From central products to primes | Supporting argument | Full combination checked locally |
 | 13 | Large conductors or large Mellin frequencies | `lem:high` | 13.1 checked, including all measurable restrictions |
-| 14 | The estimates with at most three intervals | `lem:intervals` | Open |
+| 14 | The estimates with at most three intervals | `lem:intervals` | 14.1 checked locally |
 
 ## Checked ingredients
 
