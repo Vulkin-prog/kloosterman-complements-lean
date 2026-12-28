@@ -88,3 +88,4 @@ public import KloostermanComplements.CentralCorollary
 public import KloostermanComplements.FrameBound
 public import KloostermanComplements.PrimeUnit
 public import KloostermanComplements.PrimeMaximal
+public import KloostermanComplements.BoxEstimate

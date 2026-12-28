@@ -400,3 +400,28 @@ $\theta(y)$. Summation by parts with $1/\log(\max(2,n))$ costs only
 $1/\log 2$ for the whole family of prefixes. The two suprema run over
 real endpoints and are taken inside the modulus sum. Separate elementary
 bounds on compact ranges extend the conclusions to every real $X\ge3$.
+
+## §14. Short divisor sums on rectangular products
+
+The first reduction uses a uniform comparison of two reduced residue
+classes on three intervals. The precise input, `RoughBox.Comparison`,
+has error $C N^{493/1000}$ for $q\le N^{101/200}$ whenever the product
+of the upper endpoints is at most $N$. The planned source of this
+estimate is [Goldbach Proofs, TauExponents](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/9477d40ea322195b6f33fc5c2c8621e7e97704b9/Conjectures/Goldbach/FriedlanderIwaniec1985Tau3Ap58over115/TauExponents.lean).
+The reduction is independent of the proof of that input.
+
+For a fixed signed residue $a$ coprime to $q$, a nonunit multiplier
+annihilates both terms in the discrepancy. A unit sends $a$ to one
+other reduced class. Averaging the class comparisons over the units
+bounds the discrepancy by the same error. This also covers $q=1$.
+
+Each of the three variables can now carry two divisor sums of length
+$Y\le x^{1/2000}$, with arbitrary complex coefficients of modulus at
+most one. Dividing the two endpoints by the divisor is exact on
+half-open intervals. With $N=\lceil 16x\rceil$ the total cost over
+any subset of the coprime moduli $q\le x^{501/1000}$ is at most
+$17C x^{997/1000}$, since
+$501/1000+6/2000+493/1000=997/1000$.
+There is no lower bound for a side length. This calculation accounts
+for the six truncated sums. The changes of sifting limit and their
+errors are separate steps.

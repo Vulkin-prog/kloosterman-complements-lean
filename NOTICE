@@ -40,3 +40,10 @@ are used for conductor projections, Gauss sums, the large sieve, Poisson
 summation, and elementary arithmetic estimates. Both are Apache-2.0.
 https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa
 https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
+
+KloostermanComplements/BoxClass.lean
+The reductions over invertible residues adapt the argument of
+Goldbach Proofs contributors, Apache-2.0, in TauTriples.lean.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/9477d40ea322195b6f33fc5c2c8621e7e97704b9/Conjectures/Goldbach/FriedlanderIwaniec1985Tau3Ap58over115/TauTriples.lean
+The comparison now handles a signed residue, a possibly noninvertible
+multiplier and a general triple of intervals.
