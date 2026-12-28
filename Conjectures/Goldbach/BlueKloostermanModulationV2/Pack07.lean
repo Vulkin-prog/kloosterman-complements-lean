@@ -332,9 +332,9 @@ namespace Erdos287
 seal sieveDimension M26
 
 theorem sieveDimension_ge_26 : 26 ≤ sieveDimension := by
-  have hpow : 1 ≤ (2 : ℕ) ^ 16000000 := one_le_pow₀ (by norm_num)
+  -- Keep the power symbolic when exporting this proof to independent checkers.
   unfold sieveDimension
-  omega
+  exact Nat.le_mul_of_pos_right _ (Nat.pow_pos (by decide : 0 < 2))
 
 private theorem pkc61fb4_two_pow_le_thresholdForDimension (k e : ℕ)
     (he : e ≤ 2 ^ (1024 * k ^ 8)) : 2 ^ e ≤ thresholdForDimension k := by

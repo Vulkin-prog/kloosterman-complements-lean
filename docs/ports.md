@@ -20,6 +20,10 @@ node scripts/check-ports.mjs
 * The arithmetic side of the prime proof uses the cube norm and interval estimates from the pinned [BilinearSampling](https://github.com/Vulkin-prog/bilinear-sampling-lean/tree/777aaf2d00b02f57bdf23c3f2cc244663a3a67af) dependency. The nonvanishing input is discharged by `New.zeros_on_line New.grh` from the pinned [PrimeVariance](https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce/AffineGRH) sources. The proof of the global estimates for the von Mangoldt function comes through the [common-window project](https://github.com/Vulkin-prog/elliott-halberstam-windows-lean).
 * The upstream work already draws on this series of papers. To keep the dependency direction explicit, the prime decomposition takes the power estimate directly from [PowerRaw](../KloostermanComplements/PowerRaw.lean), with the application in [PrimeSignal](../KloostermanComplements/PrimeSignal.lean). The decomposition proves a conditional implication from an amplification bound. This project supplies that bound before applying the implication. The import graph is acyclic.
 
+## Keeping a power symbolic
+
+In [Pack07](../Conjectures/Goldbach/BlueKloostermanModulationV2/Pack07.lean), `sieveDimension_ge_26` bounds $26 \cdot 2^{16000000}$ below by $26$. A proof by arithmetic normalization placed a 16,000,005-bit numeral in an auxiliary proof term. Exporting it requires a decimal string with more than 4.8 million digits. The direct proof uses positivity of the power and monotonicity of multiplication. It leaves the exponent symbolic and preserves the statement.
+
 ## Changes to the mathematics
 
 [FinalWeights](../Conjectures/Goldbach/Bfi1987FixedResidueAverageBeyondSqrtLogPower/FinalWeights.lean) and [FinalCentral](../Conjectures/Goldbach/Bfi1987FixedResidueAverageBeyondSqrtLogPower/FinalCentral.lean) carry the new powers in the central estimate. [SingleEngines](../Conjectures/Goldbach/Bfi1987FixedResidueAverageBeyondSqrtLogPower/SingleEngines.lean) combines the five estimates for the other ranges, nonvanishing and the central estimate. The [level calculation](prime-level.md) gives the arithmetic.
