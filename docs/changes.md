@@ -425,3 +425,15 @@ $501/1000+6/2000+493/1000=997/1000$.
 There is no lower bound for a side length. This calculation accounts
 for the six truncated sums. The changes of sifting limit and their
 errors are separate steps.
+
+## Section 14 · Errors in divisor expansions
+
+For $Y\le x$ a divisor lift with coefficients bounded by one
+multiplies the bound for the mean absolute value on every initial
+interval by at most $1+\log x$. This follows by counting multiples
+before summing the harmonic series. After two lifts the bound is
+$(1+\log x)^2$. If the inner approximation has mean absolute error
+at most $(1+\log x)^{-E-5}$, the error after the outer lift, multiplied
+by either of the other two weights on the two remaining sides,
+costs at most $16x/(1+\log x)^E$ in total absolute mass. This is
+a bound on triples before the summation over moduli.

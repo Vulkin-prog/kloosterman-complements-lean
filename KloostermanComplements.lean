@@ -89,3 +89,4 @@ public import KloostermanComplements.FrameBound
 public import KloostermanComplements.PrimeUnit
 public import KloostermanComplements.PrimeMaximal
 public import KloostermanComplements.BoxEstimate
+public import KloostermanComplements.BoxGap
