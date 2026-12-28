@@ -67,3 +67,14 @@ The global von Mangoldt bounds and the proof of the required Dirichlet
 nonvanishing statement use the pinned EHWindows and PrimeVariance projects.
 Their source notices give the original attributions. See docs/ports.md and
 lake-manifest.json for the dependency graph.
+
+ComplementsChallenge.lean and ComplementsSolution.lean reproduce the
+definitions needed for the 38 comparison targets. They adapt, in particular,
+the character definitions of Brice Pouly from FreeNumerator and PrimeVariance,
+the recursive cube moment of OpenAI via BilinearSampling and the elementary
+dyadic interval and roughness definitions via Goldbach Proofs. Revisions and
+licenses are given above.
+
+The source and declaration audits adapt scripts from Brice Pouly's
+modular-fractions-axes-lean, Apache License 2.0.
+https://github.com/Vulkin-prog/modular-fractions-axes-lean/tree/813a02651954290c6993ccd6d7569afbfae0ba89

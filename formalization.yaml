@@ -1,0 +1,123 @@
+version: v0.4
+project:
+  name: Kloosterman fractions with weights on linear forms and primes in a fixed residue class
+  description: >-
+    Weighted modular inverse sums over convex regions have power savings
+    for arbitrary bounded weights on finitely many nonzero linear forms.
+    The saving can be taken to be 4⁻ʳ/5 for r forms. A three-slope bilinear
+    estimate allows a small U² norm on any of the three functions.
+    For every fixed signed nonzero integer a, the maximal estimates for
+    π and ψ hold up to the level 1/2 + 13 × 10⁻¹⁷. The errors are summed
+    over positive moduli coprime to a. The endpoint may be chosen
+    independently for each modulus. A separate estimate for products of
+    rough intervals allows arbitrary relative side lengths.
+  authors:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  responsible_maintainers:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT]
+  msc2020: [11L07, 11N13, 11N35]
+sources:
+  - title: Kloosterman fractions with weights on linear forms and primes in a fixed residue class
+    authors:
+      - name: Brice Pouly
+        github: Vulkin-prog
+        orcid: "0009-0008-8491-2467"
+    id: https://doi.org/10.5281/zenodo.25686544
+    type: paper
+    relationship: formalizes
+    location: >-
+      First edition. Theorems 1.1, 1.2, 1.3 and 11.1, Propositions
+      2.1, 4.1, 7.1 and 9.1, Lemmas 3.1, 5.1, 6.1, 8.1, A.1 and
+      B.1, and Corollaries 5.2, 5.3 and 11.2.
+    license: CC-BY-4.0
+    note: >-
+      The inverse and bilinear estimates are proved with improved
+      exponents. The formal prime argument applies the power estimate
+      in Section 4 to the central products of primes. The Section 11
+      theorems are also proved in their own right. See docs/changes.md
+      for changes of proof, stronger statements and exact conventions.
+related_formalizations:
+  - id: https://github.com/Vulkin-prog/liouville-chowla-c0/blob/b86ba3ac0c0ad2b59309dcff569898f524e62cd8/recherche/complements/Complements.lean
+    relationship: adapts
+    note: The author's initial checks, retained under CC BY 4.0 in Seed.lean.
+  - id: https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/9477d40ea322195b6f33fc5c2c8621e7e97704b9/lean
+    relationship: adapts
+    note: >-
+      The prime decomposition, the auxiliary dispersion and divisor
+      estimates and the inputs for the unweighted comparison. The port
+      changes the central range and sifting parameters. See docs/ports.md,
+      docs/ports.tsv and NOTICE for the original sources and attributions.
+  - id: https://github.com/google-deepmind/formal-papers/tree/a83cc06f548cf3e81555fba2de928e8d66fbe8e5
+    relationship: adapts
+    note: Further Lean API adaptations to four files from the PaperLib Deligne bound.
+  - id: https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/Progressions
+    relationship: adapts
+    note: Cauchy–Schwarz and cube arguments via the earlier Lean ports credited in NOTICE.
+  - id: https://github.com/Vulkin-prog/affine-elliott-lean/tree/0ab1014590b54c25ad1ccee5bb29ad43281ac785
+    relationship: adapts
+    note: Source of the selected box arguments in RectangleCS.lean.
+  - id: https://github.com/Vulkin-prog/bilinear-sampling-lean/tree/777aaf2d00b02f57bdf23c3f2cc244663a3a67af
+    relationship: builds-on
+    note: Gowers norms and estimates for reciprocal phases and cyclic intervals.
+  - id: https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa
+    relationship: builds-on
+    note: Conductor projections, characters, divisor bounds and the large sieve.
+  - id: https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
+    relationship: builds-on
+    note: >-
+      Arithmetic estimates and the New.grh proof of nonvanishing for
+      Dirichlet L-functions. The analytic input New.zeros_on_line New.grh
+      is supplied to the prime decomposition and rough interval estimates.
+  - id: https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af54850a096b06076dcd656c5898155
+    relationship: builds-on
+    note: Bounds for the total von Mangoldt weight and the contribution of higher prime powers.
+  - id: https://github.com/Vulkin-prog/modular-fractions-axes-lean/tree/813a02651954290c6993ccd6d7569afbfae0ba89
+    relationship: other
+    note: Adaptation of the comparison and audit scripts.
+automation:
+  methods:
+    - method: agent
+      framework: Codex
+      models: [OpenAI GPT-6]
+      tool_setup: Lean 4.37.1 and Mathlib v4.37.1 at 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+      prompting_notes: >-
+        Brice Pouly requested a complete formalization in one public
+        project, reuse of available formal work, a record of changes
+        and a single registry comparison. The agent developed proofs,
+        adapted and checked existing sources and prepared the comparison,
+        test scripts and documentation.
+  notes: >-
+    The paper discloses substantial assistance from OpenAI language
+    models in research and writing.
+review:
+  status: agent-reviewed
+  notes: >-
+    The agent compared the quantifiers, normalizations, parameter
+    ranges and constants with the paper. The project provides checks
+    of all statement texts, elaborated types, definitions and transitive
+    proof dependencies. No independent human review is claimed.
+scope: >-
+  The 38 statements cover all 17 numbered results and additional
+  quantitative versions in a single comparison. The proof library
+  includes the supporting arguments of Sections 10 and 12. The final
+  prime and rough-interval estimates have no unproved analytic input.
+  Only propext, Classical.choice and Quot.sound are permitted.
+known_gaps:
+  - >-
+    The prime estimate fixes the residue before summing over moduli.
+    The level for products of rough intervals is a separate estimate.
+    The upper endpoint 1/2 + (2877/22) × 10⁻¹⁸ in the general maximal
+    prime estimate is strict.
+  - >-
+    Some proofs follow different routes from the paper. In particular
+    the formal proof uses Dirichlet nonvanishing with a Lean proof of
+    that input. The comparison covers the stated conclusions. It does
+    not certify every intermediate method or historical comparison in
+    the prose.

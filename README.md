@@ -4,6 +4,8 @@
 
 PDF SHA-256 · `2836d674cb6aa0b7163d06e31dd1a78a2842995e682736e6acc0690441a27fa0`
 
+[Compared statements](ComplementsChallenge.lean) · [Proofs](ComplementsSolution.lean) · [Statement map](docs/statements.md) · [Formalization metadata](formalization.yaml)
+
 ## Lean 4.37.1
 
 All 17 numbered results are proved in Lean 4.37.1. The proof library includes the analytic inputs for §12 and Appendix B.
@@ -42,9 +44,13 @@ Use Lean 4.37.1 and the Mathlib revision recorded in [lake-manifest.json](lake-m
 
 ```sh
 lake exe cache get
-lake build
+bash scripts/check.sh
 node scripts/check-prime-scale.mjs
 node scripts/check-ports.mjs
 ```
+
+There are 38 targets for a single Palomar comparison. All 38 placeholders in `ComplementsChallenge.lean` correspond to these targets. This file imports only Mathlib. The solution uses the proof library and does not import the challenge. The script compares the statements and definitions in both views of the compiled modules, checks the axioms and reports transitive dependencies. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. For a separate comparison of the exported proofs use `lake comparator` on a supported Linux system.
+
+A fresh build of the whole graph is substantial. The adapted analytic sources and the pinned dependencies emit style and deprecation warnings. The [source map](docs/ports.md) describes the adaptations.
 
 Brice Pouly. Prepared with substantial assistance from OpenAI Codex (GPT-6). New Lean code is licensed under Apache-2.0. See [NOTICE](NOTICE) for the adapted material and dependency credits.

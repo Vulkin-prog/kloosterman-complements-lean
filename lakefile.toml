@@ -1,6 +1,6 @@
 name = "KloostermanComplements"
 version = "0.1.0"
-defaultTargets = ["KloostermanComplements"]
+defaultTargets = ["ComplementsSolution"]
 
 [[require]]
 name = "mathlib"
@@ -20,3 +20,11 @@ leanOptions = { autoImplicit = false }
 name = "Conjectures"
 globs = ["Conjectures.+"]
 leanOptions = { maxHeartbeats = 2400000 }
+
+[[lean_lib]]
+name = "ComplementsChallenge"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "ComplementsSolution"
+leanOptions = { autoImplicit = false }
