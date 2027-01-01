@@ -4,6 +4,8 @@
 
 The file [ComplementsChallenge](../ComplementsChallenge.lean) imports only Mathlib. The declarations in its namespace `KloostermanRecord` fix all the definitions used by the 38 statements. [ComplementsSolution](../ComplementsSolution.lean) imports the independent proof library, gives the same definitions, and proves the statements by applying that library. The transfers include the linear inequalities defining the sets of columns, the three row measures, the admissible scales and the character expansions.
 
+At scale $Y$ the three variants of Theorem 1.1 use [InverseBound](../ComplementsChallenge.lean#L115), and the three variants of Proposition 2.1 use [ColumnBound](../ComplementsChallenge.lean#L141). Both require each pair $(a_i,b_i)$ of integer coefficients to be nonzero and to satisfy $\max(|a_i|,|b_i|)\le Y^{1/12}$. The [weights](../ComplementsChallenge.lean#L106) have modulus at most one.
+
 The numbering refers to the first edition. Each row links to the statement, the local proof of the comparison and the proof in the library. One comparison covers all 17 numbered results. Sections 10 and 12 supply arguments used in the proofs.
 
 | Statement | Meaning | Comparison | Library |

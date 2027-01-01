@@ -20,7 +20,9 @@ All 17 numbered results are proved in Lean 4.37.1. The proof library includes th
 
 [Corollary 11.2](KloostermanComplements/CentralCorollary.lean) holds for the same independent scales, with a bound of $MN/(\log Y)^A$ and [one explicit sufficient input precision](docs/changes.md) on any one of the three factors.
 
-The main estimates concern arbitrary bounded weights on integral linear forms, a bilinear average of three finite-field translates, and the level $1/2+10^{-17}$ for primes in **one fixed nonzero residue class**. In the last estimate the maximum is over the endpoint. The modulus may be any positive integer coprime to that class within the indicated range.
+The prime estimates in Theorem 1.2 concern **one fixed nonzero residue class**. For each positive modulus $q$ coprime to that class, take the supremum of the absolute error over real endpoints $2\le y\le X$, then sum over $q$. The supremum is attained for $\pi$. For $\psi$ it can fail to be attained, as [the example with $q=1$ and $X=3$](docs/changes.md) shows. The original level is $1/2+10^{-17}$.
+
+Theorem 1.1 and Proposition 2.1 allow arbitrary weights of modulus at most one on nonzero integral linear forms $a_i x+b_i y$. At scale $Y$ each form satisfies $\max(|a_i|,|b_i|)\le Y^{1/12}$. This restriction holds in [all six versions of the inverse and primitive-column estimates](docs/statements.md).
 
 For $R=4^{-r}$ the power saving in Theorem 1.1 increases from $R/7$ to $R/5$, while the range of $|k|$ increases to $Y^{2-13R/64}$. This works for arbitrary convex restrictions and any choice of the inverse. The argument for Proposition 2.1 retains both residue conditions and gives a saving $4R/25$ with $|kD|\le Y^{2-41R/200}$. These are results about the sums on columns. The [power estimate](KloostermanComplements/FrameBound.lean) used for primes holds with all three scales within a factor $r^{1420}$ of $Y=r^{5\cdot 10^{18}}$.
 

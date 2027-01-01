@@ -2,15 +2,22 @@ version: v0.4
 project:
   name: Kloosterman fractions with weights on linear forms and primes in a fixed residue class
   description: >-
-    Weighted modular inverse sums over convex regions have power savings
-    for arbitrary bounded weights on finitely many nonzero linear forms.
-    The saving can be taken to be 4⁻ʳ/5 for r forms. A three-slope bilinear
-    estimate allows a small U² norm on any of the three functions.
-    For every fixed signed nonzero integer a, the maximal estimates for
-    π and ψ hold up to the level 1/2 + 13 × 10⁻¹⁷. The errors are summed
-    over positive moduli coprime to a. The endpoint may be chosen
-    independently for each modulus. A separate estimate for products of
-    rough intervals allows arbitrary relative side lengths.
+    Modular inverse sums in convex regions at scale Y admit a power
+    saving of 4⁻ʳ/5 for r nonzero integral linear forms and frequencies
+    with 1 ≤ |k| ≤ Y^(2 − 13 × 4⁻ʳ/64). Each coefficient has absolute
+    value at most Y^(1/12), and each weight has modulus at most one.
+    The same coefficient bound applies to the primitive columns.
+    A three-slope bilinear estimate allows a small U² norm on any of the
+    three functions. A smooth model for a weighted multiplicative convolution
+    gives Fourier and U³ bounds for the error. For products of three
+    divisor-bounded weights in the central range, the progression discrepancy
+    has a power saving after removal of low conductors. A Siegel–Walfisz
+    bound on one factor gives logarithmic savings for the ordinary discrepancy.
+    For each fixed nonzero integer a, the estimates for π and ψ reach
+    level 1/2 + 13 × 10⁻¹⁷. For each positive modulus coprime to a, the
+    supremum of the absolute error over real endpoints is taken before
+    summing over moduli. A separate estimate for products of rough
+    intervals allows arbitrary relative side lengths.
   authors:
     - name: Brice Pouly
       github: Vulkin-prog
